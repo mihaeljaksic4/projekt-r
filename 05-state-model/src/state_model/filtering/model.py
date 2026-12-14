@@ -51,7 +51,7 @@ class StateModel:
 
         z = (x - self.artifact.scaler_mean) / self.artifact.scaler_std
         log_likelihood = gaussian_logpdf(
-            z, self.artifact.means, self.artifact.variances
+            z, self.artifact.means, self.artifact.covariances
         )
         log_prior = np.full(len(prior), -np.inf)
         np.log(prior, where=prior > 0, out=log_prior)

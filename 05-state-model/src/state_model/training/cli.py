@@ -12,17 +12,28 @@ def main() -> None:
     parser.add_argument("--csv", nargs="+", type=Path, required=True)
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--iterations", type=int, default=15)
+    parser.add_argument(
+        "--covariance-shrinkage",
+        type=float,
+        default=0.1,
+    )
     args = parser.parse_args()
 
     recordings = [load_omen_csv(path) for path in args.csv]
     sequences = [recording.features for recording in recordings]
     initial = initialize_model(sequences, model_version="exploratory-v1")
-    trained = fit(initial, sequences, iterations=args.iterations)
+    trained = fit(
+        initial,
+        sequences,
+        iterations=args.iterations,
+        covariance_shrinkage=args.covariance_shrinkage,
+    )
     trained.artifact.save(args.out)
 
     report = {
         "log_likelihood": trained.log_likelihood,
         "state_occupancy": trained.occupancy,
+        "covariance_shrinkage": args.covariance_shrinkage,
         "recordings": [
             {"csv": str(path), **recording.quality_report()}
             for path, recording in zip(args.csv, recordings)

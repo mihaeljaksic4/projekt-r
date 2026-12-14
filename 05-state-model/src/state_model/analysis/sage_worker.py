@@ -13,6 +13,7 @@ from sage.all import (
     identity_matrix,
     matrix,
     vector,
+    diagonal_matrix,
 )
 
 
@@ -112,6 +113,99 @@ def symbolic_sensitivity(a, stationary, states, mask):
                 }
             )
     return results
+
+
+def bhattacharyya(delta, a, b):
+    avg = (a + b) / 2
+    location = delta.dot_product(avg.solve_right(delta)) / 8
+
+    shape = 0.5 * (
+        math.log(float(avg.determinant()))
+        - 0.5 * (math.log(float(a.determinant())) + math.log(float(b.determinant())))
+    )
+
+    return max(0.0, float(location + shape))
+
+
+def emission_analysis(data):
+    states = data["states"]
+    features = data["feature_names"]
+    mask = data["mask"]
+
+    means = [vector(RDF, mu) for mu in data["means"]]
+    covariances = [matrix(RDF, cov) for cov in data["covariances"]]
+
+    n = len(states)
+    d = len(features)
+
+    distances = [[0.0] * n for _ in range(n)]
+    ablations = []
+
+    for i in range(n):
+        for j in range(i + 1, n):
+            delta = means[i] - means[j]
+            a, b = covariances[i], covariances[j]
+
+            distance = bhattacharyya(delta, a, b)
+
+            distances[i][j] = distance
+            distances[j][i] = distance
+
+            if not (mask[i][j] or mask[j][i]):
+                continue
+
+            losses = {}
+
+            for index, feature in enumerate(features):
+                keep = [k for k in range(d) if k != index]
+
+                reduced = bhattacharyya(
+                    vector(RDF, [delta[k] for k in keep]),
+                    a.matrix_from_rows_and_columns(keep, keep),
+                    b.matrix_from_rows_and_columns(keep, keep),
+                )
+
+                losses[feature] = max(0.0, distance - reduced)
+
+            ablations.append(
+                {
+                    "states": [states[i], states[j]],
+                    "distance": distance,
+                    "distance_loss": losses,
+                }
+            )
+
+    correlations = {}
+    spectra = {}
+    condition_numbers = {}
+
+    for state, cov in zip(states, covariances):
+        scaling = diagonal_matrix(
+            RDF, [1 / math.sqrt(float(cov[i, i])) for i in range(d)]
+        )
+
+        correlation = scaling * cov * scaling
+
+        eigenvalues = sorted(
+            [float(value) for value in cov.eigenvalues(algorithm="symmetric")],
+            reverse=True,
+        )
+
+        correlations[state] = [
+            [float(value) for value in row] for row in correlation.rows()
+        ]
+
+        spectra[state] = eigenvalues
+
+        condition_numbers[state] = eigenvalues[0] / eigenvalues[-1]
+
+    return {
+        "bhattacharyya_distance": distances,
+        "adjacent_pair_feature_ablation": ablations,
+        "correlation_matrices": correlations,
+        "covariance_eigenvalues": spectra,
+        "covariance_condition_numbers": condition_numbers,
+    }
 
 
 def analyze(data: dict) -> dict:
@@ -233,28 +327,6 @@ def analyze(data: dict) -> dict:
         for i in range(n)
     }
 
-    means, variances, features = data["means"], data["variances"], data["feature_names"]
-    distances = [[0.0] * n for _ in range(n)]
-    explanations = []
-    for i in range(n):
-        for j in range(i + 1, n):
-            contributions = []
-            for mi, mj, vi, vj in zip(means[i], means[j], variances[i], variances[j]):
-                avg = (vi + vj) / 2
-                contribution = (mi - mj) ** 2 / (8 * avg)
-                contribution += 0.5 * math.log(avg / math.sqrt(vi * vj))
-                contributions.append(max(0.0, contribution))
-            total = sum(contributions)
-            distances[i][j] = distances[j][i] = total
-            if mask[i][j] or mask[j][i]:
-                explanations.append(
-                    {
-                        "states": [states[i], states[j]],
-                        "distance": total,
-                        "contributions": dict(zip(features, contributions)),
-                    }
-                )
-
     return {
         "topology": topology,
         "markov_chain": {
@@ -299,10 +371,7 @@ def analyze(data: dict) -> dict:
                 for i in range(n)
             },
         },
-        "emissions": {
-            "bhattacharyya_distance": distances,
-            "adjacent_pair_feature_contributions": explanations,
-        },
+        "emissions": emission_analysis(data),
     }
 
 

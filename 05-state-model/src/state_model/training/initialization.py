@@ -44,7 +44,13 @@ def initialize_model(
         ]
     )
     fitted_means = (hand_means - means) / std
-    fitted_vars = np.full_like(fitted_means, 0.9**2)
+
+    k, d = fitted_means.shape
+    fitted_covariances = np.repeat(
+        (0.9**2 * np.eye(d))[None, :, :],
+        k,
+        axis=0,
+    )
     counts = {}
     for state_idx, state in enumerate(STATES):
         eligible = standardized[raw_labels == state_idx]
@@ -55,8 +61,12 @@ def initialize_model(
             mu = np.nanmean(eligible, axis=0)
             var = np.nanvar(eligible, axis=0)
         fitted_means[state_idx] = np.where(np.isfinite(mu), mu, fitted_means[state_idx])
-        fitted_vars[state_idx] = np.clip(
-            np.where(np.isfinite(var), var, fitted_vars[state_idx]), 0.07**2, 2.5**2
+        fitted_covariances[state_idx] = np.diag(
+            np.clip(
+                np.where(np.isfinite(var), var, 0.9**2),
+                0.07**2,
+                2.5**2,
+            )
         )
 
     pi = np.array([0.90, 0.02, 0.02, 0.02, 0.02, 0.02], dtype=float)
@@ -67,7 +77,7 @@ def initialize_model(
         transitions=default_transition_matrix(),
         mask=TRANSITION_MASK.copy(),
         means=fitted_means,
-        variances=fitted_vars,
+        covariances=fitted_covariances,
         scaler_mean=means,
         scaler_std=std,
         metadata={

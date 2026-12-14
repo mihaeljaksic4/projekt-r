@@ -11,7 +11,7 @@ def analyze_with_sage(model: ModelArtifact) -> dict:
         "mask": model.mask.astype(int).tolist(),
         "transitions": model.transitions.tolist(),
         "means": model.means.tolist(),
-        "variances": model.variances.tolist(),
+        "covariances": model.covariances.tolist(),
         "feature_names": model.feature_names,
         "cadence_seconds": model.cadence_seconds,
     }

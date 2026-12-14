@@ -21,7 +21,7 @@ def forward_backward(
     if not len(x):
         raise ValueError("An HMM session cannot be empty")
     k = len(model.states)
-    emission = gaussian_logpdf(x, model.means, model.variances)
+    emission = gaussian_logpdf(x, model.means, model.covariances)
     log_pi = np.where(model.pi > 0, np.log(np.maximum(model.pi, 1e-300)), -np.inf)
     log_a = np.where(
         model.transitions > 0, np.log(np.maximum(model.transitions, 1e-300)), -np.inf
@@ -54,12 +54,63 @@ def forward_backward(
     return log_likelihood, gamma, transitions
 
 
+def _emission_statistics(x, gamma, artifact):
+    k, d = artifact.means.shape
+
+    count = np.zeros(k)
+    first = np.zeros((k, d))
+    second = np.zeros((k, d, d))
+
+    known = np.isfinite(x)
+
+    for observed in np.unique(known, axis=0):
+        if not observed.any():
+            continue
+
+        rows = np.all(known == observed, axis=1)
+        missing = ~observed
+        values = x[rows]
+
+        for state in range(k):
+            weights = gamma[rows, state]
+            mass = weights.sum()
+
+            mu = artifact.means[state]
+            cov = artifact.covariances[state]
+
+            filled = values.copy()
+
+            if missing.any():
+                regression = np.linalg.solve(
+                    cov[np.ix_(observed, observed)],
+                    cov[np.ix_(observed, missing)],
+                )
+
+                filled[:, missing] = (
+                    mu[missing] + (values[:, observed] - mu[observed]) @ regression
+                )
+
+                conditional_cov = (
+                    cov[np.ix_(missing, missing)]
+                    - cov[np.ix_(missing, observed)] @ regression
+                )
+
+                second[state][np.ix_(missing, missing)] += mass * conditional_cov
+
+            count[state] += mass
+            first[state] += weights @ filled
+            second[state] += filled.T @ (weights[:, None] * filled)
+
+    return count, first, second
+
+
 def fit(
     artifact: ModelArtifact,
     raw_sequences: list[np.ndarray],
     *,
     iterations: int = 15,
     min_variance: float = 0.025,
+    covariance_shrinkage: float = 0.1,
     transition_prior_strength: float = 3.0,
     learn_pi: bool = False,
     tolerance: float = 1e-4,
@@ -78,6 +129,11 @@ def fit(
         raise ValueError("Training sequence has wrong feature dimensionality")
     if iterations < 1:
         raise ValueError("iterations must be >= 1")
+    if not 0 <= covariance_shrinkage <= 1:
+        raise ValueError("Covariance shrinkage must be in [0, 1]")
+
+    if min_variance <= 0:
+        raise ValueError("Minimum variance must be positive")
     k, d = artifact.means.shape
     prior_a = artifact.transitions.copy()
     history = []
@@ -89,8 +145,8 @@ def fit(
         occupancy = np.zeros(k)
         first_gamma = np.zeros(k)
         weighted_sum = np.zeros((k, d))
-        weighted_sum_sq = np.zeros((k, d))
-        weighted_count = np.zeros((k, d))
+        weighted_second = np.zeros((k, d, d))
+        weighted_count = np.zeros(k)
 
         for x in sequences:
             ll, gamma, transitions = forward_backward(x, artifact)
@@ -98,22 +154,30 @@ def fit(
             transition_counts += transitions
             occupancy += gamma.sum(axis=0)
             first_gamma += gamma[0]
-            observed = np.isfinite(x)
-            observed_x = np.where(observed, x, 0.0)
-            weighted_count += gamma.T @ observed.astype(float)
-            weighted_sum += gamma.T @ observed_x
-            weighted_sum_sq += gamma.T @ (observed_x**2)
+            count, first, second = _emission_statistics(x, gamma, artifact)
+            weighted_count += count
+            weighted_sum += first
+            weighted_second += second
 
         history.append(float(total_ll))
         new_means = artifact.means.copy()
-        new_vars = artifact.variances.copy()
-        enough = weighted_count > 1e-8
-        np.divide(weighted_sum, weighted_count, out=new_means, where=enough)
-        moment = np.zeros_like(new_vars)
-        np.divide(weighted_sum_sq, weighted_count, out=moment, where=enough)
-        new_vars[enough] = np.maximum(
-            moment[enough] - new_means[enough] ** 2, min_variance
-        )
+        new_covariances = artifact.covariances.copy()
+
+        for state in range(k):
+            mass = weighted_count[state]
+            if mass <= 1e-8:
+                continue
+
+            mu = weighted_sum[state] / mass
+            cov = weighted_second[state] / mass - np.outer(mu, mu)
+            cov = (cov + cov.T) / 2
+            cov = (1 - covariance_shrinkage) * cov + covariance_shrinkage * np.diag(
+                np.diag(cov)
+            )
+            eigenvalues, eigenvectors = np.linalg.eigh(cov)
+            eigenvalues = np.maximum(eigenvalues, min_variance)
+            new_means[state] = mu
+            new_covariances[state] = (eigenvectors * eigenvalues) @ eigenvectors.T
 
         counts = np.where(artifact.mask, transition_counts, 0.0)
         numerator = counts + transition_prior_strength * prior_a
@@ -135,7 +199,7 @@ def fit(
             transitions=new_a,
             mask=artifact.mask.copy(),
             means=new_means,
-            variances=new_vars,
+            covariances=new_covariances,
             scaler_mean=artifact.scaler_mean,
             scaler_std=artifact.scaler_std,
             cadence_seconds=artifact.cadence_seconds,
