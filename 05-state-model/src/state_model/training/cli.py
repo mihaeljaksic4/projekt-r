@@ -17,11 +17,19 @@ def main() -> None:
         type=float,
         default=0.1,
     )
+    parser.add_argument(
+        "--window",
+        type=int,
+        default=30,
+    )
     args = parser.parse_args()
 
-    recordings = [load_omen_csv(path) for path in args.csv]
+    recordings = [
+        load_omen_csv(path, slope_window_seconds=args.window) for path in args.csv
+    ]
     sequences = [recording.features for recording in recordings]
     initial = initialize_model(sequences, model_version="exploratory-v1")
+    initial.metadata["slope_window_seconds"] = args.window
     trained = fit(
         initial,
         sequences,
