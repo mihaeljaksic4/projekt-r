@@ -1,5 +1,5 @@
 from fastapi import FastAPI, WebSocket, WebSocketDisconnect, HTTPException
-from pydantic import BaseModel, ValidationError
+from pydantic import BaseModel, ValidationError, FiniteFloat
 import uvicorn
 import json
 from typing import Literal
@@ -44,6 +44,14 @@ class Event(BaseModel):
     parameters: WorkloadParameters
 
 #-------------------------------------------------
+
+#DEFINICIJA ZAHTJEVA TIME SERIES PIPELINEA:
+class GetRangeRequest(BaseModel):
+    action: Literal["get_range"]
+    start: FiniteFloat
+    end: FiniteFloat
+
+#----------------------------------------------------
 
 #BAZA PODATAKA:
 
@@ -121,7 +129,6 @@ def dohvati_telemetriju(start: float, end: float):
 #WebSocket endpoint za primanje podataka iz dijela 2:
 @app.websocket("/ws/agent")
 async def receive_data(websocket: WebSocket):
-    global latest_sample
     await websocket.accept() #prihvati vezu klijenta
 
     try:
@@ -142,7 +149,6 @@ async def receive_data(websocket: WebSocket):
                 elif podaci.get("message_type") == "telemetry":
                     mjerenje = TelemetrySample.model_validate(podaci)
                     await asyncio.to_thread(spremi_mjerenje, mjerenje)
-                    latest_sample = mjerenje 
                     print(f"Primljeno mjerenje: {mjerenje}")
 
                 elif podaci.get("message_type") == "event":
@@ -165,7 +171,6 @@ async def receive_data(websocket: WebSocket):
         print("Klijent se odspojio")
 #--------------------------------------------------------------
 
-latest_sample: TelemetrySample | None = None
 
 #WebSocket endpoint za slanje podataka u dio 4:
 @app.websocket("/ws/stream")
@@ -182,15 +187,19 @@ async def connect_client(websocket: WebSocket):
 
     try:
         while True:
-            zahtjev = await websocket.receive_text()
-            print("Primljen zahtjev:", repr(zahtjev))
+            poruka = await websocket.receive_text()
 
-            if zahtjev != "get_latest":
-                await websocket.send_json({"error": "unknown_request"})
-            elif latest_sample is None:
-                await websocket.send_json({"error": "no_telemetry_yet"})
+            try:
+                zahtjev = GetRangeRequest.model_validate_json(poruka)
+                mjerenja = await asyncio.to_thread(
+                    dohvati_telemetriju, zahtjev.start, zahtjev.end
+                )
+            except ValidationError:
+                await websocket.send_json({"error": "invalid_range_request"})
+            except HTTPException as greska:
+                await websocket.send_json({"error": greska.detail})
             else:
-                await websocket.send_json(latest_sample.model_dump(mode="json"))
+                await websocket.send_json(mjerenja)
 
     except WebSocketDisconnect:
         pass
