@@ -9,11 +9,12 @@ Predviđa stanje sustava i CPU/GPU temperature za 30 s unaprijed te na temelju t
 | `src/train.py` | iz snimljenih sesija napravi targete za t+30, istrenira Linear i Logistic Regression, spremi `models/predictor.joblib` |
 | `src/predictor.py` | feature vector → predviđeno stanje i temperature za 30 s |
 | `src/controller.py` | trenutno stanje + predikcija → jedna akcija ili `NO_ACTION` |
-| `src/executors.py` | šalje akciju kao HTTP zahtjev modulu 01 (HW adapter) ili 02 (Windows agent) |
+| `src/executors.py` | akcija iz controllera → naredba modulu 01 ili 02; vraća `ok` / `greska` / `nedostupno` |
+| `src/server.py` | WebSocket server na koji se spajaju moduli 01 i 02; šalje im naredbe i čeka odgovor |
 | `src/service.py` | petlja koja sve povezuje |
 
 ```
-vektor značajki → Prediktor → Upravljac → izvrsi → modul 01 / 02
+vektor značajki → Prediktor → Upravljac → izvrsi → server → modul 01 / 02
 ```
 
 ## Ulaz: feature vector (jednom u sekundi)
@@ -48,21 +49,29 @@ Akcija:
 
 ## Slanje akcija modulima 01 i 02
 
-Modul 06 ne izvršava akcije sam, nego ih šalje kao HTTP zahtjev modulu koji je za njih
-zadužen. Taj modul izvrši promjenu i javi platformi 03 događaj (npr. `fan_profile_changed`),
-tako da Pipeline zna da se postavka promijenila.
+Modul 06 je WebSocket server, a moduli 01 i 02 spajaju se na njega kao klijenti
+(uz svoju vezu prema platformi 03, preko koje šalju telemetriju). Putanja govori koji je modul:
 
+| Modul | Spaja se na |
+|---|---|
+| 01 HW adapter | `ws://localhost:8001/hw_adapter` |
+| 02 Windows agent | `ws://localhost:8001/windows_agent` |
+
+Naredba (06 → modul) i odgovor (modul → 06), isti format kao u `02-windows-agent/agent.py`:
+```json
+{"message_type": "command", "timestamp": 1765000000.0, "source": "control",
+ "id": "c-1", "cmd": "set_priority", "args": {"pid": 4812, "razina": "below_normal"}}
+
+{"message_type": "response", "timestamp": 1765000000.1, "source": "system-agent",
+ "id": "c-1", "ok": true, "result": {...}}
 ```
-POST http://<adresa modula>/<action>      tijelo: params kao JSON
-```
 
-| Modul | Adresa (prijedlog) | Primjer |
-|---|---|---|
-| 01 HW adapter | `http://127.0.0.1:8001` | `POST /set_fan_profile {"profile": "MAX"}` |
-| 02 Windows agent | `http://127.0.0.1:8002` | `POST /set_priority {"pid": 4812, "razina": "below_normal"}` |
+Modul nakon promjene treba javiti platformi 03 događaj (npr. `priority_changed`), da Pipeline
+zna da se postavka promijenila. Ako modul nije spojen ili ne odgovori u 5 s, akcija se preskoči
+uz poruku `[NEDOSTUPNO]`; upravljač nastavlja raditi.
 
-Očekivani odgovor: `{"status": "ok"}`, ili HTTP greška ako akcija nije uspjela.
-Ako modul ne radi, akcija se preskoči uz poruku `[NEDOSTUPNO]`; upravljač nastavlja raditi.
+Ručni test s agentom: `python src/server.py`, pa pokrenuti `agent.py` iz modula 02
+s adresom `ws://localhost:8001/windows_agent`.
 
 ## Pravila controllera
 
@@ -88,6 +97,6 @@ Putanje i postavke (`PUTANJA_PODATAKA`, `PROBNI_RAD`, …) su konstante na vrhu 
 
 ## TODO
 
-- moduli 01 i 02 trebaju HTTP endpoint za akcije (adrese i portovi su prijedlog)
+- moduli 01 i 02 trebaju drugu WebSocket vezu prema 06 (port 8001 je prijedlog)
 - nazivi fan profila prema modulu 01
 - podaci uživo umjesto čitanja CSV-a

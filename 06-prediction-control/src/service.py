@@ -7,6 +7,7 @@ import pandas as pd
 from controller import Upravljac
 from executors import izvrsi
 from predictor import Prediktor
+from server import pokreni_server
 
 PUTANJA_PODATAKA = "data/sessions.csv"
 PROBNI_RAD = True
@@ -14,6 +15,8 @@ SEKUNDI_PO_RETKU = 1
 
 
 def main():
+    if not PROBNI_RAD:
+        pokreni_server()
     prediktor = Prediktor()
     upravljac = Upravljac()
     retci = pd.read_csv(PUTANJA_PODATAKA).sort_values(["session_id", "timestamp"])
