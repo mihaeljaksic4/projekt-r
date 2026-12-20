@@ -20,39 +20,14 @@ POCETNE_POSTAVKE = {
 }
 
 MAX_RUPA_SEK = 3
+KANALI = list(SANITY)
+IMENA = {"memory_usage":"ram_usage"}
 
-def uzorci_u_tablicu(uzorci):
-    redci = []
-    for uzorak in uzorci:
-        redak = {"timestamp": uzorak["timestamp"]}
-        redak.update(uzorak["metrics"])
-        redci.append(redak)
-
-    tablica = pandas.DataFrame(redci)
-
-    #broj v pravo vrijeme
-    tablica["timestamp"] = pandas.to_datetime(tablica["timestamp"], unit="s")
-
-    tablica = tablica.set_index("timestamp").sort_index()
-    tablica = tablica.resample("1s").mean()
-
-    return tablica
-
-
-def izbaci_nemoguce_vrijednosti(tablica):
-    for kanal, (najmanje, najvise) in SANITY.items():
-        if kanal in tablica.columns:
-            rasponu = tablica[kanal].between(najmanje, najvise)
-            tablica[kanal] = tablica[kanal].where(rasponu)
-    return tablica
-
-
-
-def popravi_rupe(tablica):
-    tablica = tablica.ffill(limit=MAX_RUPA_SEK)
-    tablica["rupa"] = tablica.isna().any(axis=1)
-    return tablica
-
+def ispravno_vrijednost(kanal, vrijednost):
+    if kanal not in SANITY or vrijednost is None:
+        return False
+    najm, najv = SANITY[kanal]
+    return najm <= float(vrijednost) <= najv
 
 
 def sto_event_mijenja(event):
@@ -74,6 +49,35 @@ def sto_event_mijenja(event):
 
     return None
 
+#"offline" stuff
+def uzorci_u_tablicu(uzorci):
+    redci = []
+    for uzorak in uzorci:
+        for kanal, vrijednost in uzorak.get("metrics", {}.items()):
+            kanal = IMENA.get(kanal, kanal)
+            if ispravno_vrijednost(kanal, vrijednost):
+                redci.append({"timestamp": uzorak["timestamp"], "kanal": kanal,"vrijednost":float(vrijednost)})
+
+    tabl = pandas.DataFrame(redci, colums=["timestamp","kanal" ,"vrijednost"])
+
+    #broj v pravo vrijeme
+    tabl["timestamp"] = pandas.to_datetime(tablica["timestamp"], unit="s").dt.floor("1s")
+    tablica = tabl.pivot_table(index="timestamp", columns="kanal", values="vrijednost", aggfunc="mean")
+
+    #sve sekunde od prve do zadnje. svi kanali
+    sve = pandas.date_range(tablica.index.min(), tablica.index.max(), freq="1s")
+    tablica = tablica.reindex(index=sve, columns=KANALI)
+    tablica.index.name = "timestamp"
+    tablica.columns.name = None
+    
+    return tablica
+
+
+def popravi_rupe(tablica):
+    tablica = tablica.ffill(limit=MAX_RUPA_SEK)
+    tablica["rupa"] = tablica[KANALI].isna().any(axis=1)
+    return tablica
+
 
 def dodaj_postavke(tablica, eventi):
     #stupci workload, fan_profile, performance_profile, power_plan
@@ -90,11 +94,12 @@ def dodaj_postavke(tablica, eventi):
     promjene = pandas.DataFrame(promjene, columns=["timestamp", "naziv", "vrijednost"])
     promjene["timestamp"] = pandas.to_datetime(promjene["timestamp"], unit="s")
     promjene["timestamp"] = promjene["timestamp"].dt.floor("1s")    #zaokruzeno na sekundu
+    promjene=promjene.sort_values("timestamp", kind="stable")
 
     #po svim sek
     for naziv, pocetna_vrijednost in POCETNE_POSTAVKE.items():
-        prom_postavke = promjene[promjene["naziv"] == naziv]
-        prom_postavke = prom_postavke.set_index("timestamp")["vrijednost"]
+        prom_postavke = promjene[promjene["naziv"] == naziv].set_index("timestamp")[vrijednost]
+        
         prom_postavke = prom_postavke[~prom_postavke.index.duplicated(keep="last")]
         #ako ih je vise v istoj sekundi zadnja se deva
 
@@ -114,7 +119,7 @@ def dodaj_stupac_event(tablica, eventi):
         tablica["event"] = "NONE"
         return tablica
 
-    tablica_eventa = pandas.DataFrame(eventi)
+    tablica_eventa = pandas.DataFrame(eventi).sort_values("timestamp", kind="stable")
     tablica_eventa["timestamp"] = pandas.to_datetime(tablica_eventa["timestamp"], unit="s").dt.floor("1s")
 
     #ak v istoj sek desi vise eventa spoje se zarezom
@@ -132,7 +137,7 @@ def obradi(uzorci, eventi):
         return pandas.DataFrame()
 
     tablica = uzorci_u_tablicu(uzorci)
-    tablica = izbaci_nemoguce_vrijednosti(tablica)
+    #tablica = izbaci_nemoguce_vrijednosti(tablica)
     tablica = popravi_rupe(tablica)
 
     tablica = dodaj_postavke(tablica, eventi)

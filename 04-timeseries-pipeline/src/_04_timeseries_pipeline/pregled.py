@@ -4,9 +4,16 @@ from pathlib import Path
 
 MAPA = Path("pregledi")
 MAPA.mkdir(exist_ok=True)
+UKLJUCENO = True
+ISPISUJ = False
 
+def ocisti():
+    for datoteka in MAPA.glob("*.csv"):
+        datoteka.unlink()
 
 def spremi_pregled(naziv, podaci):
+    if not UKLJUCENO:
+        return
     putanja = MAPA / f"{naziv}.csv"
 
     if isinstance(podaci, pandas.DataFrame):
@@ -22,20 +29,15 @@ def spremi_pregled(naziv, podaci):
         print(f"[PREGLED] {naziv}: nema podataka.")
         return
 
-    # Ako datoteka već postoji, nadopuni je.
-    # Ako ne postoji, stvori novu i zapiši zaglavlje.
     postoji = putanja.exists() and putanja.stat().st_size > 0
 
     tablica.to_csv(
         putanja,
         mode="a",
         header=not postoji,
-        index=True,
+        index=isinstance(podaci, pandas.DataFrame),
         encoding="utf-8-sig"
     )
 
-    print(
-        f"[PREGLED] {naziv}: "
-        f"dodano {len(tablica)} redaka | "
-        f"ukupna datoteka: {putanja}"
-    )
+    if ISPISUJ:
+        print(f"[PREGLED] {naziv}: dodano {len(tablica)} redaka | ukupna datoteka: {putanja}")
