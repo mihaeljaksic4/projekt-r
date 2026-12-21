@@ -5,7 +5,7 @@ from state_model.filtering.numerics import gaussian_logpdf
 
 def viterbi_path(x: np.ndarray, model: ModelArtifact) -> np.ndarray:
     x = (x - model.scaler_mean) / model.scaler_std
-    emissions = gaussian_logpdf(x, model.means, model.variances)
+    emissions = gaussian_logpdf(x, model.means, model.covariances)
     with np.errstate(divide="ignore"):
         log_a = np.log(model.transitions)
         log_pi = np.log(model.pi)

@@ -1,0 +1,6956 @@
+{
+  "guarded": {
+    "valid_samples": 37538,
+    "excluded_samples": 0,
+    "adjacent_pairs": 37537,
+    "observed_transitions": [
+      [
+        11696,
+        28,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        4128,
+        9,
+        26,
+        0,
+        19
+      ],
+      [
+        0,
+        0,
+        3814,
+        3,
+        0,
+        6
+      ],
+      [
+        0,
+        0,
+        0,
+        2161,
+        18,
+        12
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        7605,
+        17
+      ],
+      [
+        28,
+        26,
+        0,
+        0,
+        0,
+        7940
+      ]
+    ],
+    "observed_state_changes": [
+      [
+        0,
+        28,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        9,
+        26,
+        0,
+        19
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0,
+        6
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        18,
+        12
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        17
+      ],
+      [
+        28,
+        26,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "state_change_count": 193,
+    "forbidden_map_changes": 0,
+    "runs": [
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T08:00:29",
+        "end": "2026-12-01T08:04:46",
+        "seconds": 258.0,
+        "bridged_missing_seconds": 0,
+        "completed": false,
+        "left_censored": true,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T08:04:47",
+        "end": "2026-12-01T08:06:03",
+        "seconds": 77.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T08:06:04",
+        "end": "2026-12-01T08:08:00",
+        "seconds": 117.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T08:08:01",
+        "end": "2026-12-01T08:10:12",
+        "seconds": 132.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T08:10:13",
+        "end": "2026-12-01T08:11:46",
+        "seconds": 94.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T08:11:47",
+        "end": "2026-12-01T08:14:58",
+        "seconds": 192.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T08:14:59",
+        "end": "2026-12-01T08:16:19",
+        "seconds": 81.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T08:16:20",
+        "end": "2026-12-01T08:17:11",
+        "seconds": 52.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T08:17:12",
+        "end": "2026-12-01T08:19:55",
+        "seconds": 164.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T08:19:56",
+        "end": "2026-12-01T08:27:55",
+        "seconds": 480.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T08:27:56",
+        "end": "2026-12-01T08:29:56",
+        "seconds": 121.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "SUSTAINED_LOAD",
+        "start": "2026-12-01T08:29:57",
+        "end": "2026-12-01T08:40:33",
+        "seconds": 637.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T08:40:34",
+        "end": "2026-12-01T08:40:43",
+        "seconds": 10.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T08:40:44",
+        "end": "2026-12-01T08:44:20",
+        "seconds": 217.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T08:44:21",
+        "end": "2026-12-01T08:52:42",
+        "seconds": 502.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T08:52:43",
+        "end": "2026-12-01T08:53:34",
+        "seconds": 52.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T08:53:35",
+        "end": "2026-12-01T08:55:34",
+        "seconds": 120.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T08:55:35",
+        "end": "2026-12-01T08:55:45",
+        "seconds": 11.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T08:55:46",
+        "end": "2026-12-01T08:56:49",
+        "seconds": 64.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T08:56:50",
+        "end": "2026-12-01T08:58:01",
+        "seconds": 72.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T08:58:02",
+        "end": "2026-12-01T08:58:53",
+        "seconds": 52.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T08:58:54",
+        "end": "2026-12-01T09:01:18",
+        "seconds": 145.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T09:01:19",
+        "end": "2026-12-01T09:02:32",
+        "seconds": 74.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T09:02:33",
+        "end": "2026-12-01T09:03:14",
+        "seconds": 42.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T09:03:15",
+        "end": "2026-12-01T09:04:14",
+        "seconds": 60.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T09:04:15",
+        "end": "2026-12-01T09:05:21",
+        "seconds": 67.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T09:05:22",
+        "end": "2026-12-01T09:08:23",
+        "seconds": 182.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T09:08:24",
+        "end": "2026-12-01T09:17:57",
+        "seconds": 574.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T09:17:58",
+        "end": "2026-12-01T09:18:39",
+        "seconds": 42.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T09:18:40",
+        "end": "2026-12-01T09:19:10",
+        "seconds": 31.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T09:19:11",
+        "end": "2026-12-01T09:20:18",
+        "seconds": 68.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T09:20:19",
+        "end": "2026-12-01T09:20:50",
+        "seconds": 32.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T09:20:51",
+        "end": "2026-12-01T09:21:06",
+        "seconds": 16.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T09:21:07",
+        "end": "2026-12-01T09:22:53",
+        "seconds": 107.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T09:22:54",
+        "end": "2026-12-01T09:23:46",
+        "seconds": 53.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T09:23:47",
+        "end": "2026-12-01T09:25:25",
+        "seconds": 99.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T09:25:26",
+        "end": "2026-12-01T09:25:56",
+        "seconds": 31.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T09:25:57",
+        "end": "2026-12-01T09:27:43",
+        "seconds": 107.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T09:27:44",
+        "end": "2026-12-01T09:28:25",
+        "seconds": 42.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T09:28:26",
+        "end": "2026-12-01T09:29:50",
+        "seconds": 85.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T09:29:51",
+        "end": "2026-12-01T09:32:49",
+        "seconds": 179.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T09:32:50",
+        "end": "2026-12-01T09:40:48",
+        "seconds": 479.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T09:40:49",
+        "end": "2026-12-01T09:42:55",
+        "seconds": 127.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T09:42:56",
+        "end": "2026-12-01T09:44:31",
+        "seconds": 96.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T09:44:32",
+        "end": "2026-12-01T09:45:43",
+        "seconds": 72.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T09:45:44",
+        "end": "2026-12-01T09:47:46",
+        "seconds": 123.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T09:47:47",
+        "end": "2026-12-01T09:49:59",
+        "seconds": 133.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "SUSTAINED_LOAD",
+        "start": "2026-12-01T09:50:00",
+        "end": "2026-12-01T09:50:46",
+        "seconds": 47.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T09:50:47",
+        "end": "2026-12-01T09:50:56",
+        "seconds": 10.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T09:50:57",
+        "end": "2026-12-01T09:52:21",
+        "seconds": 85.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T09:52:22",
+        "end": "2026-12-01T09:53:09",
+        "seconds": 48.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T09:53:10",
+        "end": "2026-12-01T09:55:45",
+        "seconds": 156.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T09:55:46",
+        "end": "2026-12-01T10:03:14",
+        "seconds": 449.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T10:03:15",
+        "end": "2026-12-01T10:03:48",
+        "seconds": 34.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T10:03:49",
+        "end": "2026-12-01T10:05:40",
+        "seconds": 112.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T10:05:41",
+        "end": "2026-12-01T10:16:02",
+        "seconds": 622.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T10:16:03",
+        "end": "2026-12-01T10:19:06",
+        "seconds": 184.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T10:19:07",
+        "end": "2026-12-01T10:27:36",
+        "seconds": 510.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T10:27:37",
+        "end": "2026-12-01T10:29:13",
+        "seconds": 97.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T10:29:14",
+        "end": "2026-12-01T10:29:45",
+        "seconds": 32.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T10:29:46",
+        "end": "2026-12-01T10:35:26",
+        "seconds": 341.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T10:35:27",
+        "end": "2026-12-01T10:35:39",
+        "seconds": 13.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T10:35:40",
+        "end": "2026-12-01T10:40:57",
+        "seconds": 318.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T10:40:58",
+        "end": "2026-12-01T10:43:52",
+        "seconds": 175.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T10:43:53",
+        "end": "2026-12-01T10:50:45",
+        "seconds": 413.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T10:50:46",
+        "end": "2026-12-01T10:51:26",
+        "seconds": 41.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T10:51:27",
+        "end": "2026-12-01T10:53:38",
+        "seconds": 132.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T10:53:39",
+        "end": "2026-12-01T11:05:14",
+        "seconds": 696.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T11:05:15",
+        "end": "2026-12-01T11:08:31",
+        "seconds": 197.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T11:08:32",
+        "end": "2026-12-01T11:16:22",
+        "seconds": 471.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T11:16:23",
+        "end": "2026-12-01T11:16:55",
+        "seconds": 33.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T11:16:56",
+        "end": "2026-12-01T11:18:26",
+        "seconds": 91.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T11:18:27",
+        "end": "2026-12-01T11:19:20",
+        "seconds": 54.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T11:19:21",
+        "end": "2026-12-01T11:19:49",
+        "seconds": 29.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T11:19:50",
+        "end": "2026-12-01T11:21:30",
+        "seconds": 101.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T11:21:31",
+        "end": "2026-12-01T11:22:25",
+        "seconds": 55.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T11:22:26",
+        "end": "2026-12-01T11:24:31",
+        "seconds": 126.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T11:24:32",
+        "end": "2026-12-01T11:25:01",
+        "seconds": 30.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T11:25:02",
+        "end": "2026-12-01T11:25:34",
+        "seconds": 33.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T11:25:35",
+        "end": "2026-12-01T11:26:36",
+        "seconds": 62.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T11:26:37",
+        "end": "2026-12-01T11:27:06",
+        "seconds": 30.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T11:27:07",
+        "end": "2026-12-01T11:27:22",
+        "seconds": 16.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T11:27:23",
+        "end": "2026-12-01T11:30:13",
+        "seconds": 171.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T11:30:14",
+        "end": "2026-12-01T11:39:21",
+        "seconds": 548.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T11:39:22",
+        "end": "2026-12-01T11:40:07",
+        "seconds": 46.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T11:40:08",
+        "end": "2026-12-01T11:42:03",
+        "seconds": 116.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T11:42:04",
+        "end": "2026-12-01T11:52:09",
+        "seconds": 606.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T11:52:10",
+        "end": "2026-12-01T11:55:23",
+        "seconds": 194.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T11:55:24",
+        "end": "2026-12-01T12:02:49",
+        "seconds": 446.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T12:02:50",
+        "end": "2026-12-01T12:03:53",
+        "seconds": 64.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T12:03:54",
+        "end": "2026-12-01T12:05:10",
+        "seconds": 77.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T12:05:11",
+        "end": "2026-12-01T12:17:08",
+        "seconds": 718.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T12:17:09",
+        "end": "2026-12-01T12:19:24",
+        "seconds": 136.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T12:19:25",
+        "end": "2026-12-01T12:26:18",
+        "seconds": 414.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T12:26:19",
+        "end": "2026-12-01T12:27:09",
+        "seconds": 51.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T12:27:10",
+        "end": "2026-12-01T12:29:08",
+        "seconds": 119.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T12:29:09",
+        "end": "2026-12-01T12:41:05",
+        "seconds": 717.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T12:41:06",
+        "end": "2026-12-01T12:44:18",
+        "seconds": 193.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T12:44:19",
+        "end": "2026-12-01T12:51:16",
+        "seconds": 418.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T12:51:17",
+        "end": "2026-12-01T12:52:09",
+        "seconds": 53.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T12:52:10",
+        "end": "2026-12-01T12:53:36",
+        "seconds": 87.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T12:53:37",
+        "end": "2026-12-01T13:02:19",
+        "seconds": 523.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T13:02:20",
+        "end": "2026-12-01T13:04:55",
+        "seconds": 156.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T13:04:56",
+        "end": "2026-12-01T13:12:55",
+        "seconds": 480.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T13:12:56",
+        "end": "2026-12-01T13:13:46",
+        "seconds": 51.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T13:13:47",
+        "end": "2026-12-01T13:15:40",
+        "seconds": 114.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T13:15:41",
+        "end": "2026-12-01T13:16:00",
+        "seconds": 20.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T13:16:01",
+        "end": "2026-12-01T13:16:59",
+        "seconds": 59.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T13:17:00",
+        "end": "2026-12-01T13:17:29",
+        "seconds": 30.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T13:17:30",
+        "end": "2026-12-01T13:19:04",
+        "seconds": 95.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T13:19:05",
+        "end": "2026-12-01T13:21:23",
+        "seconds": 139.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T13:21:24",
+        "end": "2026-12-01T13:22:12",
+        "seconds": 49.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T13:22:13",
+        "end": "2026-12-01T13:22:54",
+        "seconds": 42.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T13:22:55",
+        "end": "2026-12-01T13:23:45",
+        "seconds": 51.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T13:23:46",
+        "end": "2026-12-01T13:24:02",
+        "seconds": 17.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T13:24:03",
+        "end": "2026-12-01T13:26:54",
+        "seconds": 172.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T13:26:55",
+        "end": "2026-12-01T13:33:36",
+        "seconds": 402.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T13:33:37",
+        "end": "2026-12-01T13:35:38",
+        "seconds": 122.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "SUSTAINED_LOAD",
+        "start": "2026-12-01T13:35:39",
+        "end": "2026-12-01T13:36:39",
+        "seconds": 61.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T13:36:40",
+        "end": "2026-12-01T13:36:49",
+        "seconds": 10.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T13:36:50",
+        "end": "2026-12-01T13:37:57",
+        "seconds": 68.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T13:37:58",
+        "end": "2026-12-01T13:39:09",
+        "seconds": 72.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T13:39:10",
+        "end": "2026-12-01T13:41:32",
+        "seconds": 143.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T13:41:33",
+        "end": "2026-12-01T13:42:20",
+        "seconds": 48.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T13:42:21",
+        "end": "2026-12-01T13:43:01",
+        "seconds": 41.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T13:43:02",
+        "end": "2026-12-01T13:44:57",
+        "seconds": 116.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "SUSTAINED_LOAD",
+        "start": "2026-12-01T13:44:58",
+        "end": "2026-12-01T13:45:12",
+        "seconds": 15.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T13:45:13",
+        "end": "2026-12-01T13:48:58",
+        "seconds": 226.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T13:48:59",
+        "end": "2026-12-01T13:55:16",
+        "seconds": 378.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T13:55:17",
+        "end": "2026-12-01T13:57:02",
+        "seconds": 106.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T13:57:03",
+        "end": "2026-12-01T13:57:30",
+        "seconds": 28.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T13:57:31",
+        "end": "2026-12-01T13:58:19",
+        "seconds": 49.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T13:58:20",
+        "end": "2026-12-01T13:59:10",
+        "seconds": 51.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T13:59:11",
+        "end": "2026-12-01T14:00:20",
+        "seconds": 70.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T14:00:21",
+        "end": "2026-12-01T14:02:37",
+        "seconds": 137.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T14:02:38",
+        "end": "2026-12-01T14:03:30",
+        "seconds": 53.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T14:03:31",
+        "end": "2026-12-01T14:04:39",
+        "seconds": 69.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T14:04:40",
+        "end": "2026-12-01T14:06:45",
+        "seconds": 126.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T14:06:46",
+        "end": "2026-12-01T14:09:25",
+        "seconds": 160.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T14:09:26",
+        "end": "2026-12-01T14:15:46",
+        "seconds": 381.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T14:15:47",
+        "end": "2026-12-01T14:16:56",
+        "seconds": 70.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T14:16:57",
+        "end": "2026-12-01T14:18:03",
+        "seconds": 67.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T14:18:04",
+        "end": "2026-12-01T14:28:59",
+        "seconds": 656.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T14:29:00",
+        "end": "2026-12-01T14:32:20",
+        "seconds": 201.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T14:32:21",
+        "end": "2026-12-01T14:39:28",
+        "seconds": 428.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T14:39:29",
+        "end": "2026-12-01T14:41:35",
+        "seconds": 127.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "SUSTAINED_LOAD",
+        "start": "2026-12-01T14:41:36",
+        "end": "2026-12-01T14:52:03",
+        "seconds": 628.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T14:52:04",
+        "end": "2026-12-01T14:55:44",
+        "seconds": 221.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T14:55:45",
+        "end": "2026-12-01T15:02:50",
+        "seconds": 426.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T15:02:51",
+        "end": "2026-12-01T15:03:36",
+        "seconds": 46.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T15:03:37",
+        "end": "2026-12-01T15:05:33",
+        "seconds": 117.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T15:05:34",
+        "end": "2026-12-01T15:17:24",
+        "seconds": 711.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T15:17:25",
+        "end": "2026-12-01T15:21:23",
+        "seconds": 239.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T15:21:24",
+        "end": "2026-12-01T15:28:16",
+        "seconds": 413.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T15:28:17",
+        "end": "2026-12-01T15:30:42",
+        "seconds": 146.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "SUSTAINED_LOAD",
+        "start": "2026-12-01T15:30:43",
+        "end": "2026-12-01T15:42:08",
+        "seconds": 686.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T15:42:09",
+        "end": "2026-12-01T15:46:42",
+        "seconds": 274.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T15:46:43",
+        "end": "2026-12-01T15:52:10",
+        "seconds": 328.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T15:52:11",
+        "end": "2026-12-01T15:52:58",
+        "seconds": 48.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T15:52:59",
+        "end": "2026-12-01T15:55:51",
+        "seconds": 173.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T15:55:52",
+        "end": "2026-12-01T16:02:47",
+        "seconds": 416.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T16:02:48",
+        "end": "2026-12-01T16:06:17",
+        "seconds": 210.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T16:06:18",
+        "end": "2026-12-01T16:14:42",
+        "seconds": 505.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T16:14:43",
+        "end": "2026-12-01T16:15:47",
+        "seconds": 65.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T16:15:48",
+        "end": "2026-12-01T16:17:39",
+        "seconds": 112.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T16:17:40",
+        "end": "2026-12-01T16:27:11",
+        "seconds": 572.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T16:27:12",
+        "end": "2026-12-01T16:30:43",
+        "seconds": 212.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T16:30:44",
+        "end": "2026-12-01T16:38:49",
+        "seconds": 486.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T16:38:50",
+        "end": "2026-12-01T16:39:46",
+        "seconds": 57.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T16:39:47",
+        "end": "2026-12-01T16:41:49",
+        "seconds": 123.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T16:41:50",
+        "end": "2026-12-01T16:43:00",
+        "seconds": 71.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T16:43:01",
+        "end": "2026-12-01T16:44:13",
+        "seconds": 73.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T16:44:14",
+        "end": "2026-12-01T16:47:19",
+        "seconds": 186.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T16:47:20",
+        "end": "2026-12-01T16:48:45",
+        "seconds": 86.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T16:48:46",
+        "end": "2026-12-01T16:50:51",
+        "seconds": 126.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T16:50:52",
+        "end": "2026-12-01T16:54:48",
+        "seconds": 237.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T16:54:49",
+        "end": "2026-12-01T17:00:47",
+        "seconds": 359.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T17:00:48",
+        "end": "2026-12-01T17:03:12",
+        "seconds": 145.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "SUSTAINED_LOAD",
+        "start": "2026-12-01T17:03:13",
+        "end": "2026-12-01T17:12:02",
+        "seconds": 530.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T17:12:03",
+        "end": "2026-12-01T17:16:20",
+        "seconds": 258.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T17:16:21",
+        "end": "2026-12-01T17:21:52",
+        "seconds": 332.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T17:21:53",
+        "end": "2026-12-01T17:24:36",
+        "seconds": 164.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "SUSTAINED_LOAD",
+        "start": "2026-12-01T17:24:37",
+        "end": "2026-12-01T17:35:06",
+        "seconds": 630.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T17:35:07",
+        "end": "2026-12-01T17:40:05",
+        "seconds": 299.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T17:40:06",
+        "end": "2026-12-01T17:45:30",
+        "seconds": 325.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T17:45:31",
+        "end": "2026-12-01T17:47:35",
+        "seconds": 125.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "SUSTAINED_LOAD",
+        "start": "2026-12-01T17:47:36",
+        "end": "2026-12-01T17:57:24",
+        "seconds": 589.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T17:57:25",
+        "end": "2026-12-01T18:01:33",
+        "seconds": 249.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T18:01:34",
+        "end": "2026-12-01T18:08:09",
+        "seconds": 396.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T18:08:10",
+        "end": "2026-12-01T18:08:40",
+        "seconds": 31.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T18:08:41",
+        "end": "2026-12-01T18:10:59",
+        "seconds": 139.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T18:11:00",
+        "end": "2026-12-01T18:19:39",
+        "seconds": 520.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T18:19:40",
+        "end": "2026-12-01T18:24:13",
+        "seconds": 274.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T18:24:14",
+        "end": "2026-12-01T18:26:06",
+        "seconds": 113.0,
+        "bridged_missing_seconds": 0,
+        "completed": false,
+        "left_censored": false,
+        "right_censored": true
+      }
+    ],
+    "bridged_missing_seconds": 0,
+    "dwell": {
+      "IDLE": {
+        "runs": 29,
+        "completed_runs": 27,
+        "censored_runs": 2,
+        "observed_mean_seconds": 420.51851851851853,
+        "observed_median_seconds": 426.0,
+        "observed_p25_seconds": 388.5,
+        "observed_p75_seconds": 480.0,
+        "observed_max_seconds": 574.0,
+        "hmm_expected_seconds": 408.92330325149675
+      },
+      "LOAD_RISING": {
+        "runs": 54,
+        "completed_runs": 54,
+        "censored_runs": 0,
+        "observed_mean_seconds": 77.44444444444444,
+        "observed_median_seconds": 62.0,
+        "observed_p25_seconds": 48.0,
+        "observed_p75_seconds": 119.75,
+        "observed_max_seconds": 192.0,
+        "hmm_expected_seconds": 60.35025470167066
+      },
+      "SUSTAINED_LOAD": {
+        "runs": 9,
+        "completed_runs": 9,
+        "censored_runs": 0,
+        "observed_mean_seconds": 424.77777777777777,
+        "observed_median_seconds": 589.0,
+        "observed_p25_seconds": 61.0,
+        "observed_p75_seconds": 630.0,
+        "observed_max_seconds": 686.0,
+        "hmm_expected_seconds": 426.92039956873055
+      },
+      "THERMAL_RESPONSE": {
+        "runs": 30,
+        "completed_runs": 30,
+        "censored_runs": 0,
+        "observed_mean_seconds": 73.03333333333333,
+        "observed_median_seconds": 81.0,
+        "observed_p25_seconds": 28.75,
+        "observed_p75_seconds": 112.0,
+        "observed_max_seconds": 173.0,
+        "hmm_expected_seconds": 61.06245007126676
+      },
+      "THERMAL_STEADY": {
+        "runs": 18,
+        "completed_runs": 18,
+        "censored_runs": 0,
+        "observed_mean_seconds": 423.5,
+        "observed_median_seconds": 521.5,
+        "observed_p25_seconds": 120.75,
+        "observed_p75_seconds": 647.5,
+        "observed_max_seconds": 718.0,
+        "hmm_expected_seconds": 361.71440658537813
+      },
+      "COOLING": {
+        "runs": 54,
+        "completed_runs": 54,
+        "censored_runs": 0,
+        "observed_mean_seconds": 148.03703703703704,
+        "observed_median_seconds": 144.0,
+        "observed_p25_seconds": 88.0,
+        "observed_p75_seconds": 196.25,
+        "observed_max_seconds": 299.0,
+        "hmm_expected_seconds": 112.35349025985383
+      }
+    }
+  },
+  "online_map": {
+    "valid_samples": 37538,
+    "excluded_samples": 0,
+    "adjacent_pairs": 37537,
+    "observed_transitions": [
+      [
+        13388,
+        32,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        3447,
+        9,
+        34,
+        0,
+        17
+      ],
+      [
+        0,
+        0,
+        3797,
+        9,
+        0,
+        0
+      ],
+      [
+        0,
+        5,
+        0,
+        2508,
+        23,
+        19
+      ],
+      [
+        0,
+        0,
+        0,
+        4,
+        7872,
+        19
+      ],
+      [
+        33,
+        23,
+        0,
+        0,
+        0,
+        6297
+      ]
+    ],
+    "observed_state_changes": [
+      [
+        0,
+        32,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        9,
+        34,
+        0,
+        17
+      ],
+      [
+        0,
+        0,
+        0,
+        9,
+        0,
+        0
+      ],
+      [
+        0,
+        5,
+        0,
+        0,
+        23,
+        19
+      ],
+      [
+        0,
+        0,
+        0,
+        4,
+        0,
+        19
+      ],
+      [
+        33,
+        23,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "state_change_count": 228,
+    "forbidden_map_changes": 6,
+    "runs": [
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T08:00:29",
+        "end": "2026-12-01T08:04:46",
+        "seconds": 258.0,
+        "bridged_missing_seconds": 0,
+        "completed": false,
+        "left_censored": true,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T08:04:47",
+        "end": "2026-12-01T08:05:42",
+        "seconds": 56.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T08:05:43",
+        "end": "2026-12-01T08:05:50",
+        "seconds": 8.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T08:05:51",
+        "end": "2026-12-01T08:05:52",
+        "seconds": 2.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T08:05:53",
+        "end": "2026-12-01T08:05:56",
+        "seconds": 4.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T08:05:57",
+        "end": "2026-12-01T08:07:22",
+        "seconds": 86.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T08:07:23",
+        "end": "2026-12-01T08:07:59",
+        "seconds": 37.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T08:08:00",
+        "end": "2026-12-01T08:08:40",
+        "seconds": 41.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T08:08:41",
+        "end": "2026-12-01T08:09:59",
+        "seconds": 79.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T08:10:00",
+        "end": "2026-12-01T08:10:05",
+        "seconds": 6.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T08:10:06",
+        "end": "2026-12-01T08:11:46",
+        "seconds": 101.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T08:11:47",
+        "end": "2026-12-01T08:12:33",
+        "seconds": 47.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T08:12:34",
+        "end": "2026-12-01T08:13:38",
+        "seconds": 65.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T08:13:39",
+        "end": "2026-12-01T08:13:41",
+        "seconds": 3.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T08:13:42",
+        "end": "2026-12-01T08:14:08",
+        "seconds": 27.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T08:14:09",
+        "end": "2026-12-01T08:14:52",
+        "seconds": 44.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T08:14:53",
+        "end": "2026-12-01T08:16:19",
+        "seconds": 87.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T08:16:20",
+        "end": "2026-12-01T08:17:04",
+        "seconds": 45.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T08:17:05",
+        "end": "2026-12-01T08:18:30",
+        "seconds": 86.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T08:18:31",
+        "end": "2026-12-01T08:27:55",
+        "seconds": 565.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T08:27:56",
+        "end": "2026-12-01T08:29:56",
+        "seconds": 121.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "SUSTAINED_LOAD",
+        "start": "2026-12-01T08:29:57",
+        "end": "2026-12-01T08:40:33",
+        "seconds": 637.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T08:40:34",
+        "end": "2026-12-01T08:40:34",
+        "seconds": 1.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T08:40:35",
+        "end": "2026-12-01T08:42:56",
+        "seconds": 142.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T08:42:57",
+        "end": "2026-12-01T08:52:42",
+        "seconds": 586.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T08:52:43",
+        "end": "2026-12-01T08:53:14",
+        "seconds": 32.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T08:53:15",
+        "end": "2026-12-01T08:53:21",
+        "seconds": 7.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T08:53:22",
+        "end": "2026-12-01T08:53:34",
+        "seconds": 13.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T08:53:35",
+        "end": "2026-12-01T08:55:34",
+        "seconds": 120.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T08:55:35",
+        "end": "2026-12-01T08:55:44",
+        "seconds": 10.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T08:55:45",
+        "end": "2026-12-01T08:56:16",
+        "seconds": 32.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T08:56:17",
+        "end": "2026-12-01T08:58:01",
+        "seconds": 105.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T08:58:02",
+        "end": "2026-12-01T08:58:53",
+        "seconds": 52.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T08:58:54",
+        "end": "2026-12-01T09:01:17",
+        "seconds": 144.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T09:01:18",
+        "end": "2026-12-01T09:01:48",
+        "seconds": 31.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T09:01:49",
+        "end": "2026-12-01T09:02:22",
+        "seconds": 34.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T09:02:23",
+        "end": "2026-12-01T09:03:14",
+        "seconds": 52.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T09:03:15",
+        "end": "2026-12-01T09:03:42",
+        "seconds": 28.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T09:03:43",
+        "end": "2026-12-01T09:05:21",
+        "seconds": 99.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T09:05:22",
+        "end": "2026-12-01T09:08:11",
+        "seconds": 170.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T09:08:12",
+        "end": "2026-12-01T09:17:57",
+        "seconds": 586.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T09:17:58",
+        "end": "2026-12-01T09:18:39",
+        "seconds": 42.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T09:18:40",
+        "end": "2026-12-01T09:19:02",
+        "seconds": 23.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T09:19:03",
+        "end": "2026-12-01T09:19:10",
+        "seconds": 8.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T09:19:11",
+        "end": "2026-12-01T09:20:16",
+        "seconds": 66.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T09:20:17",
+        "end": "2026-12-01T09:20:50",
+        "seconds": 34.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T09:20:51",
+        "end": "2026-12-01T09:20:51",
+        "seconds": 1.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T09:20:52",
+        "end": "2026-12-01T09:21:06",
+        "seconds": 15.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T09:21:07",
+        "end": "2026-12-01T09:22:51",
+        "seconds": 105.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T09:22:52",
+        "end": "2026-12-01T09:23:46",
+        "seconds": 55.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T09:23:47",
+        "end": "2026-12-01T09:25:25",
+        "seconds": 99.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T09:25:26",
+        "end": "2026-12-01T09:25:56",
+        "seconds": 31.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T09:25:57",
+        "end": "2026-12-01T09:27:42",
+        "seconds": 106.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T09:27:43",
+        "end": "2026-12-01T09:28:25",
+        "seconds": 43.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T09:28:26",
+        "end": "2026-12-01T09:29:50",
+        "seconds": 85.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T09:29:51",
+        "end": "2026-12-01T09:32:09",
+        "seconds": 139.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T09:32:10",
+        "end": "2026-12-01T09:40:47",
+        "seconds": 518.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T09:40:48",
+        "end": "2026-12-01T09:42:55",
+        "seconds": 128.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T09:42:56",
+        "end": "2026-12-01T09:44:29",
+        "seconds": 94.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T09:44:30",
+        "end": "2026-12-01T09:45:43",
+        "seconds": 74.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T09:45:44",
+        "end": "2026-12-01T09:47:44",
+        "seconds": 121.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T09:47:45",
+        "end": "2026-12-01T09:49:59",
+        "seconds": 135.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "SUSTAINED_LOAD",
+        "start": "2026-12-01T09:50:00",
+        "end": "2026-12-01T09:50:46",
+        "seconds": 47.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T09:50:47",
+        "end": "2026-12-01T09:50:47",
+        "seconds": 1.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T09:50:48",
+        "end": "2026-12-01T09:52:19",
+        "seconds": 92.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T09:52:20",
+        "end": "2026-12-01T09:53:09",
+        "seconds": 50.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T09:53:10",
+        "end": "2026-12-01T09:54:45",
+        "seconds": 96.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T09:54:46",
+        "end": "2026-12-01T10:03:14",
+        "seconds": 509.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T10:03:15",
+        "end": "2026-12-01T10:03:44",
+        "seconds": 30.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T10:03:45",
+        "end": "2026-12-01T10:05:22",
+        "seconds": 98.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T10:05:23",
+        "end": "2026-12-01T10:16:02",
+        "seconds": 640.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T10:16:03",
+        "end": "2026-12-01T10:18:59",
+        "seconds": 177.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T10:19:00",
+        "end": "2026-12-01T10:27:35",
+        "seconds": 516.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T10:27:36",
+        "end": "2026-12-01T10:28:13",
+        "seconds": 38.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T10:28:14",
+        "end": "2026-12-01T10:29:45",
+        "seconds": 92.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T10:29:46",
+        "end": "2026-12-01T10:35:26",
+        "seconds": 341.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T10:35:27",
+        "end": "2026-12-01T10:35:33",
+        "seconds": 7.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T10:35:34",
+        "end": "2026-12-01T10:39:16",
+        "seconds": 223.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T10:39:17",
+        "end": "2026-12-01T10:39:29",
+        "seconds": 13.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T10:39:30",
+        "end": "2026-12-01T10:40:56",
+        "seconds": 87.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T10:40:57",
+        "end": "2026-12-01T10:42:58",
+        "seconds": 122.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T10:42:59",
+        "end": "2026-12-01T10:50:45",
+        "seconds": 467.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T10:50:46",
+        "end": "2026-12-01T10:51:26",
+        "seconds": 41.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T10:51:27",
+        "end": "2026-12-01T10:53:08",
+        "seconds": 102.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T10:53:09",
+        "end": "2026-12-01T11:05:14",
+        "seconds": 726.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T11:05:15",
+        "end": "2026-12-01T11:08:07",
+        "seconds": 173.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T11:08:08",
+        "end": "2026-12-01T11:16:22",
+        "seconds": 495.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T11:16:23",
+        "end": "2026-12-01T11:16:55",
+        "seconds": 33.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T11:16:56",
+        "end": "2026-12-01T11:18:26",
+        "seconds": 91.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T11:18:27",
+        "end": "2026-12-01T11:19:19",
+        "seconds": 53.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T11:19:20",
+        "end": "2026-12-01T11:19:49",
+        "seconds": 30.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T11:19:50",
+        "end": "2026-12-01T11:21:25",
+        "seconds": 96.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T11:21:26",
+        "end": "2026-12-01T11:22:25",
+        "seconds": 60.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T11:22:26",
+        "end": "2026-12-01T11:24:30",
+        "seconds": 125.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T11:24:31",
+        "end": "2026-12-01T11:25:01",
+        "seconds": 31.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T11:25:02",
+        "end": "2026-12-01T11:25:34",
+        "seconds": 33.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T11:25:35",
+        "end": "2026-12-01T11:26:36",
+        "seconds": 62.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T11:26:37",
+        "end": "2026-12-01T11:27:06",
+        "seconds": 30.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T11:27:07",
+        "end": "2026-12-01T11:27:13",
+        "seconds": 7.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T11:27:14",
+        "end": "2026-12-01T11:27:22",
+        "seconds": 9.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T11:27:23",
+        "end": "2026-12-01T11:29:17",
+        "seconds": 115.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T11:29:18",
+        "end": "2026-12-01T11:39:20",
+        "seconds": 603.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T11:39:21",
+        "end": "2026-12-01T11:40:07",
+        "seconds": 47.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T11:40:08",
+        "end": "2026-12-01T11:41:39",
+        "seconds": 92.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T11:41:40",
+        "end": "2026-12-01T11:52:09",
+        "seconds": 630.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T11:52:10",
+        "end": "2026-12-01T11:55:05",
+        "seconds": 176.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T11:55:06",
+        "end": "2026-12-01T12:02:47",
+        "seconds": 462.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T12:02:48",
+        "end": "2026-12-01T12:03:30",
+        "seconds": 43.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T12:03:31",
+        "end": "2026-12-01T12:05:10",
+        "seconds": 100.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T12:05:11",
+        "end": "2026-12-01T12:17:08",
+        "seconds": 718.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T12:17:09",
+        "end": "2026-12-01T12:19:24",
+        "seconds": 136.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T12:19:25",
+        "end": "2026-12-01T12:26:18",
+        "seconds": 414.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T12:26:19",
+        "end": "2026-12-01T12:26:51",
+        "seconds": 33.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T12:26:52",
+        "end": "2026-12-01T12:28:37",
+        "seconds": 106.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T12:28:38",
+        "end": "2026-12-01T12:41:05",
+        "seconds": 748.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T12:41:06",
+        "end": "2026-12-01T12:43:57",
+        "seconds": 172.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T12:43:58",
+        "end": "2026-12-01T12:51:15",
+        "seconds": 438.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T12:51:16",
+        "end": "2026-12-01T12:51:46",
+        "seconds": 31.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T12:51:47",
+        "end": "2026-12-01T12:53:33",
+        "seconds": 107.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T12:53:34",
+        "end": "2026-12-01T13:02:19",
+        "seconds": 526.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T13:02:20",
+        "end": "2026-12-01T13:04:28",
+        "seconds": 129.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T13:04:29",
+        "end": "2026-12-01T13:12:55",
+        "seconds": 507.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T13:12:56",
+        "end": "2026-12-01T13:13:46",
+        "seconds": 51.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T13:13:47",
+        "end": "2026-12-01T13:15:30",
+        "seconds": 104.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T13:15:31",
+        "end": "2026-12-01T13:15:59",
+        "seconds": 29.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T13:16:00",
+        "end": "2026-12-01T13:16:57",
+        "seconds": 58.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T13:16:58",
+        "end": "2026-12-01T13:17:29",
+        "seconds": 32.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T13:17:30",
+        "end": "2026-12-01T13:19:04",
+        "seconds": 95.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T13:19:05",
+        "end": "2026-12-01T13:21:21",
+        "seconds": 137.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T13:21:22",
+        "end": "2026-12-01T13:22:08",
+        "seconds": 47.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T13:22:09",
+        "end": "2026-12-01T13:22:53",
+        "seconds": 45.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T13:22:54",
+        "end": "2026-12-01T13:23:45",
+        "seconds": 52.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T13:23:46",
+        "end": "2026-12-01T13:24:02",
+        "seconds": 17.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T13:24:03",
+        "end": "2026-12-01T13:26:04",
+        "seconds": 122.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T13:26:05",
+        "end": "2026-12-01T13:29:23",
+        "seconds": 199.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T13:29:24",
+        "end": "2026-12-01T13:29:35",
+        "seconds": 12.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T13:29:36",
+        "end": "2026-12-01T13:33:36",
+        "seconds": 241.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T13:33:37",
+        "end": "2026-12-01T13:35:38",
+        "seconds": 122.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "SUSTAINED_LOAD",
+        "start": "2026-12-01T13:35:39",
+        "end": "2026-12-01T13:36:39",
+        "seconds": 61.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T13:36:40",
+        "end": "2026-12-01T13:36:40",
+        "seconds": 1.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T13:36:41",
+        "end": "2026-12-01T13:37:56",
+        "seconds": 76.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T13:37:57",
+        "end": "2026-12-01T13:39:09",
+        "seconds": 73.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T13:39:10",
+        "end": "2026-12-01T13:41:27",
+        "seconds": 138.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T13:41:28",
+        "end": "2026-12-01T13:41:32",
+        "seconds": 5.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T13:41:33",
+        "end": "2026-12-01T13:42:20",
+        "seconds": 48.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T13:42:21",
+        "end": "2026-12-01T13:42:59",
+        "seconds": 39.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T13:43:00",
+        "end": "2026-12-01T13:44:57",
+        "seconds": 118.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "SUSTAINED_LOAD",
+        "start": "2026-12-01T13:44:58",
+        "end": "2026-12-01T13:45:05",
+        "seconds": 8.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T13:45:06",
+        "end": "2026-12-01T13:45:07",
+        "seconds": 2.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T13:45:08",
+        "end": "2026-12-01T13:47:53",
+        "seconds": 166.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T13:47:54",
+        "end": "2026-12-01T13:55:16",
+        "seconds": 443.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T13:55:17",
+        "end": "2026-12-01T13:55:54",
+        "seconds": 38.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T13:55:55",
+        "end": "2026-12-01T13:57:30",
+        "seconds": 96.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T13:57:31",
+        "end": "2026-12-01T13:58:19",
+        "seconds": 49.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T13:58:20",
+        "end": "2026-12-01T13:59:10",
+        "seconds": 51.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T13:59:11",
+        "end": "2026-12-01T13:59:41",
+        "seconds": 31.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T13:59:42",
+        "end": "2026-12-01T14:00:12",
+        "seconds": 31.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T14:00:13",
+        "end": "2026-12-01T14:01:56",
+        "seconds": 104.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T14:01:57",
+        "end": "2026-12-01T14:02:37",
+        "seconds": 41.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T14:02:38",
+        "end": "2026-12-01T14:03:12",
+        "seconds": 35.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T14:03:13",
+        "end": "2026-12-01T14:03:15",
+        "seconds": 3.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T14:03:16",
+        "end": "2026-12-01T14:03:28",
+        "seconds": 13.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T14:03:29",
+        "end": "2026-12-01T14:04:37",
+        "seconds": 69.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T14:04:38",
+        "end": "2026-12-01T14:05:19",
+        "seconds": 42.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T14:05:20",
+        "end": "2026-12-01T14:06:39",
+        "seconds": 80.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T14:06:40",
+        "end": "2026-12-01T14:08:33",
+        "seconds": 114.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T14:08:34",
+        "end": "2026-12-01T14:15:46",
+        "seconds": 433.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T14:15:47",
+        "end": "2026-12-01T14:16:17",
+        "seconds": 31.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T14:16:18",
+        "end": "2026-12-01T14:18:03",
+        "seconds": 106.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T14:18:04",
+        "end": "2026-12-01T14:28:59",
+        "seconds": 656.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T14:29:00",
+        "end": "2026-12-01T14:31:14",
+        "seconds": 135.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T14:31:15",
+        "end": "2026-12-01T14:39:27",
+        "seconds": 493.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T14:39:28",
+        "end": "2026-12-01T14:41:35",
+        "seconds": 128.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "SUSTAINED_LOAD",
+        "start": "2026-12-01T14:41:36",
+        "end": "2026-12-01T14:52:01",
+        "seconds": 626.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T14:52:02",
+        "end": "2026-12-01T14:52:02",
+        "seconds": 1.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T14:52:03",
+        "end": "2026-12-01T14:54:34",
+        "seconds": 152.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T14:54:35",
+        "end": "2026-12-01T15:02:50",
+        "seconds": 496.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T15:02:51",
+        "end": "2026-12-01T15:03:34",
+        "seconds": 44.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T15:03:35",
+        "end": "2026-12-01T15:05:16",
+        "seconds": 102.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T15:05:17",
+        "end": "2026-12-01T15:17:24",
+        "seconds": 728.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T15:17:25",
+        "end": "2026-12-01T15:20:04",
+        "seconds": 160.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T15:20:05",
+        "end": "2026-12-01T15:28:15",
+        "seconds": 491.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T15:28:16",
+        "end": "2026-12-01T15:30:42",
+        "seconds": 147.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "SUSTAINED_LOAD",
+        "start": "2026-12-01T15:30:43",
+        "end": "2026-12-01T15:42:06",
+        "seconds": 684.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T15:42:07",
+        "end": "2026-12-01T15:42:07",
+        "seconds": 1.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T15:42:08",
+        "end": "2026-12-01T15:44:58",
+        "seconds": 171.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T15:44:59",
+        "end": "2026-12-01T15:52:08",
+        "seconds": 430.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T15:52:09",
+        "end": "2026-12-01T15:52:58",
+        "seconds": 50.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T15:52:59",
+        "end": "2026-12-01T15:54:43",
+        "seconds": 105.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T15:54:44",
+        "end": "2026-12-01T15:55:06",
+        "seconds": 23.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T15:55:07",
+        "end": "2026-12-01T15:55:17",
+        "seconds": 11.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T15:55:18",
+        "end": "2026-12-01T16:02:47",
+        "seconds": 450.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T16:02:48",
+        "end": "2026-12-01T16:05:26",
+        "seconds": 159.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T16:05:27",
+        "end": "2026-12-01T16:14:39",
+        "seconds": 553.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T16:14:40",
+        "end": "2026-12-01T16:15:47",
+        "seconds": 68.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T16:15:48",
+        "end": "2026-12-01T16:17:35",
+        "seconds": 108.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T16:17:36",
+        "end": "2026-12-01T16:27:11",
+        "seconds": 576.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T16:27:12",
+        "end": "2026-12-01T16:30:02",
+        "seconds": 171.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T16:30:03",
+        "end": "2026-12-01T16:38:48",
+        "seconds": 526.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T16:38:49",
+        "end": "2026-12-01T16:39:39",
+        "seconds": 51.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T16:39:40",
+        "end": "2026-12-01T16:40:21",
+        "seconds": 42.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T16:40:22",
+        "end": "2026-12-01T16:41:48",
+        "seconds": 87.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T16:41:49",
+        "end": "2026-12-01T16:43:00",
+        "seconds": 72.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T16:43:01",
+        "end": "2026-12-01T16:44:11",
+        "seconds": 71.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T16:44:12",
+        "end": "2026-12-01T16:47:19",
+        "seconds": 188.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T16:47:20",
+        "end": "2026-12-01T16:48:44",
+        "seconds": 85.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T16:48:45",
+        "end": "2026-12-01T16:50:51",
+        "seconds": 127.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T16:50:52",
+        "end": "2026-12-01T16:52:56",
+        "seconds": 125.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T16:52:57",
+        "end": "2026-12-01T17:00:45",
+        "seconds": 469.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T17:00:46",
+        "end": "2026-12-01T17:03:12",
+        "seconds": 147.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "SUSTAINED_LOAD",
+        "start": "2026-12-01T17:03:13",
+        "end": "2026-12-01T17:12:00",
+        "seconds": 528.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T17:12:01",
+        "end": "2026-12-01T17:12:01",
+        "seconds": 1.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T17:12:02",
+        "end": "2026-12-01T17:14:47",
+        "seconds": 166.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T17:14:48",
+        "end": "2026-12-01T17:21:52",
+        "seconds": 425.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T17:21:53",
+        "end": "2026-12-01T17:24:36",
+        "seconds": 164.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "SUSTAINED_LOAD",
+        "start": "2026-12-01T17:24:37",
+        "end": "2026-12-01T17:35:04",
+        "seconds": 628.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T17:35:05",
+        "end": "2026-12-01T17:35:05",
+        "seconds": 1.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T17:35:06",
+        "end": "2026-12-01T17:37:49",
+        "seconds": 164.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T17:37:50",
+        "end": "2026-12-01T17:45:29",
+        "seconds": 460.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T17:45:30",
+        "end": "2026-12-01T17:47:35",
+        "seconds": 126.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "SUSTAINED_LOAD",
+        "start": "2026-12-01T17:47:36",
+        "end": "2026-12-01T17:57:22",
+        "seconds": 587.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T17:57:23",
+        "end": "2026-12-01T17:57:24",
+        "seconds": 2.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T17:57:25",
+        "end": "2026-12-01T18:00:22",
+        "seconds": 178.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T18:00:23",
+        "end": "2026-12-01T18:08:08",
+        "seconds": 466.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T18:08:09",
+        "end": "2026-12-01T18:08:40",
+        "seconds": 32.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T18:08:41",
+        "end": "2026-12-01T18:10:30",
+        "seconds": 110.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T18:10:31",
+        "end": "2026-12-01T18:19:39",
+        "seconds": 549.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T18:19:40",
+        "end": "2026-12-01T18:22:53",
+        "seconds": 194.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T18:22:54",
+        "end": "2026-12-01T18:26:06",
+        "seconds": 193.0,
+        "bridged_missing_seconds": 0,
+        "completed": false,
+        "left_censored": false,
+        "right_censored": true
+      }
+    ],
+    "bridged_missing_seconds": 0,
+    "dwell": {
+      "IDLE": {
+        "runs": 34,
+        "completed_runs": 32,
+        "censored_runs": 2,
+        "observed_mean_seconds": 405.34375,
+        "observed_median_seconds": 466.5,
+        "observed_p25_seconds": 422.25,
+        "observed_p75_seconds": 510.75,
+        "observed_max_seconds": 603.0,
+        "hmm_expected_seconds": 408.92330325149675
+      },
+      "LOAD_RISING": {
+        "runs": 60,
+        "completed_runs": 60,
+        "censored_runs": 0,
+        "observed_mean_seconds": 58.45,
+        "observed_median_seconds": 43.0,
+        "observed_p25_seconds": 31.75,
+        "observed_p75_seconds": 69.0,
+        "observed_max_seconds": 188.0,
+        "hmm_expected_seconds": 60.35025470167066
+      },
+      "SUSTAINED_LOAD": {
+        "runs": 9,
+        "completed_runs": 9,
+        "censored_runs": 0,
+        "observed_mean_seconds": 422.8888888888889,
+        "observed_median_seconds": 587.0,
+        "observed_p25_seconds": 61.0,
+        "observed_p75_seconds": 628.0,
+        "observed_max_seconds": 684.0,
+        "hmm_expected_seconds": 426.92039956873055
+      },
+      "THERMAL_RESPONSE": {
+        "runs": 47,
+        "completed_runs": 47,
+        "censored_runs": 0,
+        "observed_mean_seconds": 54.361702127659576,
+        "observed_median_seconds": 65.0,
+        "observed_p25_seconds": 7.0,
+        "observed_p75_seconds": 99.0,
+        "observed_max_seconds": 110.0,
+        "hmm_expected_seconds": 61.06245007126676
+      },
+      "THERMAL_STEADY": {
+        "runs": 23,
+        "completed_runs": 23,
+        "censored_runs": 0,
+        "observed_mean_seconds": 343.2608695652174,
+        "observed_median_seconds": 341.0,
+        "observed_p25_seconds": 46.5,
+        "observed_p75_seconds": 635.0,
+        "observed_max_seconds": 748.0,
+        "hmm_expected_seconds": 361.71440658537813
+      },
+      "COOLING": {
+        "runs": 56,
+        "completed_runs": 56,
+        "censored_runs": 0,
+        "observed_mean_seconds": 113.44642857142857,
+        "observed_median_seconds": 120.5,
+        "observed_p25_seconds": 82.75,
+        "observed_p75_seconds": 153.75,
+        "observed_max_seconds": 194.0,
+        "hmm_expected_seconds": 112.35349025985383
+      }
+    }
+  },
+  "viterbi": {
+    "valid_samples": 37538,
+    "excluded_samples": 0,
+    "adjacent_pairs": 37537,
+    "observed_transitions": [
+      [
+        13475,
+        33,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        3337,
+        9,
+        30,
+        0,
+        17
+      ],
+      [
+        0,
+        0,
+        3834,
+        9,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2515,
+        22,
+        20
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        7915,
+        19
+      ],
+      [
+        33,
+        23,
+        0,
+        0,
+        0,
+        6243
+      ]
+    ],
+    "observed_state_changes": [
+      [
+        0,
+        33,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        9,
+        30,
+        0,
+        17
+      ],
+      [
+        0,
+        0,
+        0,
+        9,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        22,
+        20
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0,
+        19
+      ],
+      [
+        33,
+        23,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "state_change_count": 218,
+    "forbidden_map_changes": 0,
+    "runs": [
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T08:00:29",
+        "end": "2026-12-01T08:04:45",
+        "seconds": 257.0,
+        "bridged_missing_seconds": 0,
+        "completed": false,
+        "left_censored": true,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T08:04:46",
+        "end": "2026-12-01T08:05:39",
+        "seconds": 54.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T08:05:40",
+        "end": "2026-12-01T08:05:49",
+        "seconds": 10.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T08:05:50",
+        "end": "2026-12-01T08:07:18",
+        "seconds": 89.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T08:07:19",
+        "end": "2026-12-01T08:07:59",
+        "seconds": 41.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T08:08:00",
+        "end": "2026-12-01T08:08:36",
+        "seconds": 37.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T08:08:37",
+        "end": "2026-12-01T08:09:55",
+        "seconds": 79.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T08:09:56",
+        "end": "2026-12-01T08:10:04",
+        "seconds": 9.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T08:10:05",
+        "end": "2026-12-01T08:11:45",
+        "seconds": 101.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T08:11:46",
+        "end": "2026-12-01T08:12:29",
+        "seconds": 44.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T08:12:30",
+        "end": "2026-12-01T08:14:05",
+        "seconds": 96.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T08:14:06",
+        "end": "2026-12-01T08:14:52",
+        "seconds": 47.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T08:14:53",
+        "end": "2026-12-01T08:16:18",
+        "seconds": 86.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T08:16:19",
+        "end": "2026-12-01T08:17:01",
+        "seconds": 43.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T08:17:02",
+        "end": "2026-12-01T08:18:28",
+        "seconds": 87.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T08:18:29",
+        "end": "2026-12-01T08:27:54",
+        "seconds": 566.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T08:27:55",
+        "end": "2026-12-01T08:29:54",
+        "seconds": 120.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "SUSTAINED_LOAD",
+        "start": "2026-12-01T08:29:55",
+        "end": "2026-12-01T08:40:33",
+        "seconds": 639.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T08:40:34",
+        "end": "2026-12-01T08:40:34",
+        "seconds": 1.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T08:40:35",
+        "end": "2026-12-01T08:42:53",
+        "seconds": 139.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T08:42:54",
+        "end": "2026-12-01T08:52:42",
+        "seconds": 589.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T08:52:43",
+        "end": "2026-12-01T08:53:32",
+        "seconds": 50.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T08:53:33",
+        "end": "2026-12-01T08:55:31",
+        "seconds": 119.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T08:55:32",
+        "end": "2026-12-01T08:55:44",
+        "seconds": 13.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T08:55:45",
+        "end": "2026-12-01T08:56:14",
+        "seconds": 30.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T08:56:15",
+        "end": "2026-12-01T08:57:59",
+        "seconds": 105.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T08:58:00",
+        "end": "2026-12-01T08:58:52",
+        "seconds": 53.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T08:58:53",
+        "end": "2026-12-01T09:01:16",
+        "seconds": 144.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T09:01:17",
+        "end": "2026-12-01T09:01:47",
+        "seconds": 31.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T09:01:48",
+        "end": "2026-12-01T09:02:22",
+        "seconds": 35.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T09:02:23",
+        "end": "2026-12-01T09:03:13",
+        "seconds": 51.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T09:03:14",
+        "end": "2026-12-01T09:03:41",
+        "seconds": 28.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T09:03:42",
+        "end": "2026-12-01T09:05:21",
+        "seconds": 100.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T09:05:22",
+        "end": "2026-12-01T09:08:08",
+        "seconds": 167.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T09:08:09",
+        "end": "2026-12-01T09:17:56",
+        "seconds": 588.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T09:17:57",
+        "end": "2026-12-01T09:18:35",
+        "seconds": 39.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T09:18:36",
+        "end": "2026-12-01T09:19:00",
+        "seconds": 25.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T09:19:01",
+        "end": "2026-12-01T09:19:01",
+        "seconds": 1.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T09:19:02",
+        "end": "2026-12-01T09:19:07",
+        "seconds": 6.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T09:19:08",
+        "end": "2026-12-01T09:20:16",
+        "seconds": 69.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T09:20:17",
+        "end": "2026-12-01T09:21:04",
+        "seconds": 48.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T09:21:05",
+        "end": "2026-12-01T09:22:51",
+        "seconds": 107.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T09:22:52",
+        "end": "2026-12-01T09:23:43",
+        "seconds": 52.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T09:23:44",
+        "end": "2026-12-01T09:25:22",
+        "seconds": 99.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T09:25:23",
+        "end": "2026-12-01T09:25:55",
+        "seconds": 33.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T09:25:56",
+        "end": "2026-12-01T09:27:41",
+        "seconds": 106.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T09:27:42",
+        "end": "2026-12-01T09:28:21",
+        "seconds": 40.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T09:28:22",
+        "end": "2026-12-01T09:29:49",
+        "seconds": 88.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T09:29:50",
+        "end": "2026-12-01T09:32:07",
+        "seconds": 138.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T09:32:08",
+        "end": "2026-12-01T09:40:47",
+        "seconds": 520.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T09:40:48",
+        "end": "2026-12-01T09:42:52",
+        "seconds": 125.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T09:42:53",
+        "end": "2026-12-01T09:44:29",
+        "seconds": 97.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T09:44:30",
+        "end": "2026-12-01T09:45:40",
+        "seconds": 71.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T09:45:41",
+        "end": "2026-12-01T09:47:44",
+        "seconds": 124.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T09:47:45",
+        "end": "2026-12-01T09:49:51",
+        "seconds": 127.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "SUSTAINED_LOAD",
+        "start": "2026-12-01T09:49:52",
+        "end": "2026-12-01T09:50:46",
+        "seconds": 55.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T09:50:47",
+        "end": "2026-12-01T09:50:47",
+        "seconds": 1.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T09:50:48",
+        "end": "2026-12-01T09:52:18",
+        "seconds": 91.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T09:52:19",
+        "end": "2026-12-01T09:53:06",
+        "seconds": 48.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T09:53:07",
+        "end": "2026-12-01T09:54:42",
+        "seconds": 96.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T09:54:43",
+        "end": "2026-12-01T10:03:13",
+        "seconds": 511.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T10:03:14",
+        "end": "2026-12-01T10:03:43",
+        "seconds": 30.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T10:03:44",
+        "end": "2026-12-01T10:05:20",
+        "seconds": 97.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T10:05:21",
+        "end": "2026-12-01T10:16:01",
+        "seconds": 641.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T10:16:02",
+        "end": "2026-12-01T10:18:56",
+        "seconds": 175.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T10:18:57",
+        "end": "2026-12-01T10:27:35",
+        "seconds": 519.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T10:27:36",
+        "end": "2026-12-01T10:28:09",
+        "seconds": 34.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T10:28:10",
+        "end": "2026-12-01T10:29:42",
+        "seconds": 93.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T10:29:43",
+        "end": "2026-12-01T10:35:22",
+        "seconds": 340.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T10:35:23",
+        "end": "2026-12-01T10:35:31",
+        "seconds": 9.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T10:35:32",
+        "end": "2026-12-01T10:39:12",
+        "seconds": 221.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T10:39:13",
+        "end": "2026-12-01T10:39:27",
+        "seconds": 15.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T10:39:28",
+        "end": "2026-12-01T10:40:56",
+        "seconds": 89.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T10:40:57",
+        "end": "2026-12-01T10:42:56",
+        "seconds": 120.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T10:42:57",
+        "end": "2026-12-01T10:50:45",
+        "seconds": 469.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T10:50:46",
+        "end": "2026-12-01T10:51:23",
+        "seconds": 38.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T10:51:24",
+        "end": "2026-12-01T10:53:04",
+        "seconds": 101.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T10:53:05",
+        "end": "2026-12-01T11:05:13",
+        "seconds": 729.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T11:05:14",
+        "end": "2026-12-01T11:08:05",
+        "seconds": 172.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T11:08:06",
+        "end": "2026-12-01T11:16:21",
+        "seconds": 496.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T11:16:22",
+        "end": "2026-12-01T11:16:53",
+        "seconds": 32.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T11:16:54",
+        "end": "2026-12-01T11:18:26",
+        "seconds": 93.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T11:18:27",
+        "end": "2026-12-01T11:19:19",
+        "seconds": 53.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T11:19:20",
+        "end": "2026-12-01T11:19:48",
+        "seconds": 29.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T11:19:49",
+        "end": "2026-12-01T11:21:21",
+        "seconds": 93.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T11:21:22",
+        "end": "2026-12-01T11:22:25",
+        "seconds": 64.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T11:22:26",
+        "end": "2026-12-01T11:24:30",
+        "seconds": 125.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T11:24:31",
+        "end": "2026-12-01T11:25:00",
+        "seconds": 30.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T11:25:01",
+        "end": "2026-12-01T11:25:34",
+        "seconds": 34.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T11:25:35",
+        "end": "2026-12-01T11:26:35",
+        "seconds": 61.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T11:26:36",
+        "end": "2026-12-01T11:27:20",
+        "seconds": 45.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T11:27:21",
+        "end": "2026-12-01T11:29:15",
+        "seconds": 115.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T11:29:16",
+        "end": "2026-12-01T11:39:19",
+        "seconds": 604.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T11:39:20",
+        "end": "2026-12-01T11:40:04",
+        "seconds": 45.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T11:40:05",
+        "end": "2026-12-01T11:41:36",
+        "seconds": 92.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T11:41:37",
+        "end": "2026-12-01T11:52:09",
+        "seconds": 633.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T11:52:10",
+        "end": "2026-12-01T11:55:01",
+        "seconds": 172.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T11:55:02",
+        "end": "2026-12-01T12:02:47",
+        "seconds": 466.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T12:02:48",
+        "end": "2026-12-01T12:03:29",
+        "seconds": 42.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T12:03:30",
+        "end": "2026-12-01T12:05:08",
+        "seconds": 99.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T12:05:09",
+        "end": "2026-12-01T12:17:08",
+        "seconds": 720.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T12:17:09",
+        "end": "2026-12-01T12:19:22",
+        "seconds": 134.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T12:19:23",
+        "end": "2026-12-01T12:26:18",
+        "seconds": 416.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T12:26:19",
+        "end": "2026-12-01T12:26:50",
+        "seconds": 32.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T12:26:51",
+        "end": "2026-12-01T12:28:34",
+        "seconds": 104.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T12:28:35",
+        "end": "2026-12-01T12:41:05",
+        "seconds": 751.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T12:41:06",
+        "end": "2026-12-01T12:43:51",
+        "seconds": 166.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T12:43:52",
+        "end": "2026-12-01T12:51:15",
+        "seconds": 444.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T12:51:16",
+        "end": "2026-12-01T12:51:44",
+        "seconds": 29.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T12:51:45",
+        "end": "2026-12-01T12:53:30",
+        "seconds": 106.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T12:53:31",
+        "end": "2026-12-01T13:02:19",
+        "seconds": 529.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T13:02:20",
+        "end": "2026-12-01T13:04:24",
+        "seconds": 125.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T13:04:25",
+        "end": "2026-12-01T13:12:54",
+        "seconds": 510.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T13:12:55",
+        "end": "2026-12-01T13:13:42",
+        "seconds": 48.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T13:13:43",
+        "end": "2026-12-01T13:15:27",
+        "seconds": 105.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T13:15:28",
+        "end": "2026-12-01T13:15:58",
+        "seconds": 31.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T13:15:59",
+        "end": "2026-12-01T13:16:57",
+        "seconds": 59.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T13:16:58",
+        "end": "2026-12-01T13:17:27",
+        "seconds": 30.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T13:17:28",
+        "end": "2026-12-01T13:19:04",
+        "seconds": 97.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T13:19:05",
+        "end": "2026-12-01T13:21:21",
+        "seconds": 137.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T13:21:22",
+        "end": "2026-12-01T13:22:05",
+        "seconds": 44.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T13:22:06",
+        "end": "2026-12-01T13:22:52",
+        "seconds": 47.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T13:22:53",
+        "end": "2026-12-01T13:23:41",
+        "seconds": 49.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T13:23:42",
+        "end": "2026-12-01T13:24:01",
+        "seconds": 20.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T13:24:02",
+        "end": "2026-12-01T13:26:00",
+        "seconds": 119.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T13:26:01",
+        "end": "2026-12-01T13:29:20",
+        "seconds": 200.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T13:29:21",
+        "end": "2026-12-01T13:29:21",
+        "seconds": 1.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T13:29:22",
+        "end": "2026-12-01T13:29:34",
+        "seconds": 13.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T13:29:35",
+        "end": "2026-12-01T13:33:35",
+        "seconds": 241.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T13:33:36",
+        "end": "2026-12-01T13:35:35",
+        "seconds": 120.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "SUSTAINED_LOAD",
+        "start": "2026-12-01T13:35:36",
+        "end": "2026-12-01T13:36:39",
+        "seconds": 64.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T13:36:40",
+        "end": "2026-12-01T13:36:40",
+        "seconds": 1.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T13:36:41",
+        "end": "2026-12-01T13:37:56",
+        "seconds": 76.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T13:37:57",
+        "end": "2026-12-01T13:39:06",
+        "seconds": 70.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T13:39:07",
+        "end": "2026-12-01T13:41:24",
+        "seconds": 138.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T13:41:25",
+        "end": "2026-12-01T13:41:31",
+        "seconds": 7.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T13:41:32",
+        "end": "2026-12-01T13:42:18",
+        "seconds": 47.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T13:42:19",
+        "end": "2026-12-01T13:42:59",
+        "seconds": 41.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T13:43:00",
+        "end": "2026-12-01T13:44:51",
+        "seconds": 112.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "SUSTAINED_LOAD",
+        "start": "2026-12-01T13:44:52",
+        "end": "2026-12-01T13:45:05",
+        "seconds": 14.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T13:45:06",
+        "end": "2026-12-01T13:45:06",
+        "seconds": 1.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T13:45:07",
+        "end": "2026-12-01T13:47:49",
+        "seconds": 163.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T13:47:50",
+        "end": "2026-12-01T13:55:15",
+        "seconds": 446.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T13:55:16",
+        "end": "2026-12-01T13:55:51",
+        "seconds": 36.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T13:55:52",
+        "end": "2026-12-01T13:57:28",
+        "seconds": 97.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T13:57:29",
+        "end": "2026-12-01T13:58:19",
+        "seconds": 51.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T13:58:20",
+        "end": "2026-12-01T13:59:10",
+        "seconds": 51.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T13:59:11",
+        "end": "2026-12-01T13:59:39",
+        "seconds": 29.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T13:59:40",
+        "end": "2026-12-01T14:00:12",
+        "seconds": 33.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T14:00:13",
+        "end": "2026-12-01T14:01:53",
+        "seconds": 101.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T14:01:54",
+        "end": "2026-12-01T14:02:37",
+        "seconds": 44.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T14:02:38",
+        "end": "2026-12-01T14:03:26",
+        "seconds": 49.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T14:03:27",
+        "end": "2026-12-01T14:04:37",
+        "seconds": 71.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T14:04:38",
+        "end": "2026-12-01T14:05:16",
+        "seconds": 39.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T14:05:17",
+        "end": "2026-12-01T14:06:39",
+        "seconds": 83.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T14:06:40",
+        "end": "2026-12-01T14:08:31",
+        "seconds": 112.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T14:08:32",
+        "end": "2026-12-01T14:15:46",
+        "seconds": 435.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T14:15:47",
+        "end": "2026-12-01T14:16:15",
+        "seconds": 29.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T14:16:16",
+        "end": "2026-12-01T14:18:00",
+        "seconds": 105.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T14:18:01",
+        "end": "2026-12-01T14:28:58",
+        "seconds": 658.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T14:28:59",
+        "end": "2026-12-01T14:31:11",
+        "seconds": 133.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T14:31:12",
+        "end": "2026-12-01T14:39:27",
+        "seconds": 496.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T14:39:28",
+        "end": "2026-12-01T14:41:32",
+        "seconds": 125.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "SUSTAINED_LOAD",
+        "start": "2026-12-01T14:41:33",
+        "end": "2026-12-01T14:52:01",
+        "seconds": 629.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T14:52:02",
+        "end": "2026-12-01T14:52:02",
+        "seconds": 1.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T14:52:03",
+        "end": "2026-12-01T14:54:31",
+        "seconds": 149.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T14:54:32",
+        "end": "2026-12-01T15:02:49",
+        "seconds": 498.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T15:02:50",
+        "end": "2026-12-01T15:03:31",
+        "seconds": 42.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T15:03:32",
+        "end": "2026-12-01T15:05:11",
+        "seconds": 100.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T15:05:12",
+        "end": "2026-12-01T15:17:23",
+        "seconds": 732.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T15:17:24",
+        "end": "2026-12-01T15:20:02",
+        "seconds": 159.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T15:20:03",
+        "end": "2026-12-01T15:28:15",
+        "seconds": 493.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T15:28:16",
+        "end": "2026-12-01T15:30:39",
+        "seconds": 144.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "SUSTAINED_LOAD",
+        "start": "2026-12-01T15:30:40",
+        "end": "2026-12-01T15:42:06",
+        "seconds": 687.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T15:42:07",
+        "end": "2026-12-01T15:42:07",
+        "seconds": 1.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T15:42:08",
+        "end": "2026-12-01T15:44:54",
+        "seconds": 167.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T15:44:55",
+        "end": "2026-12-01T15:52:07",
+        "seconds": 433.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T15:52:08",
+        "end": "2026-12-01T15:52:55",
+        "seconds": 48.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T15:52:56",
+        "end": "2026-12-01T15:54:40",
+        "seconds": 105.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T15:54:41",
+        "end": "2026-12-01T15:55:03",
+        "seconds": 23.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T15:55:04",
+        "end": "2026-12-01T15:55:14",
+        "seconds": 11.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T15:55:15",
+        "end": "2026-12-01T16:02:47",
+        "seconds": 453.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T16:02:48",
+        "end": "2026-12-01T16:05:23",
+        "seconds": 156.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T16:05:24",
+        "end": "2026-12-01T16:14:39",
+        "seconds": 556.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T16:14:40",
+        "end": "2026-12-01T16:15:42",
+        "seconds": 63.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T16:15:43",
+        "end": "2026-12-01T16:17:32",
+        "seconds": 110.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T16:17:33",
+        "end": "2026-12-01T16:27:11",
+        "seconds": 579.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T16:27:12",
+        "end": "2026-12-01T16:29:59",
+        "seconds": 168.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T16:30:00",
+        "end": "2026-12-01T16:38:48",
+        "seconds": 529.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T16:38:49",
+        "end": "2026-12-01T16:39:37",
+        "seconds": 49.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T16:39:38",
+        "end": "2026-12-01T16:40:18",
+        "seconds": 41.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T16:40:19",
+        "end": "2026-12-01T16:41:47",
+        "seconds": 89.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T16:41:48",
+        "end": "2026-12-01T16:42:57",
+        "seconds": 70.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T16:42:58",
+        "end": "2026-12-01T16:44:10",
+        "seconds": 73.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T16:44:11",
+        "end": "2026-12-01T16:47:17",
+        "seconds": 187.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T16:47:18",
+        "end": "2026-12-01T16:48:43",
+        "seconds": 86.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T16:48:44",
+        "end": "2026-12-01T16:50:50",
+        "seconds": 127.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T16:50:51",
+        "end": "2026-12-01T16:52:51",
+        "seconds": 121.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T16:52:52",
+        "end": "2026-12-01T17:00:45",
+        "seconds": 474.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T17:00:46",
+        "end": "2026-12-01T17:03:09",
+        "seconds": 144.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "SUSTAINED_LOAD",
+        "start": "2026-12-01T17:03:10",
+        "end": "2026-12-01T17:12:00",
+        "seconds": 531.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T17:12:01",
+        "end": "2026-12-01T17:12:01",
+        "seconds": 1.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T17:12:02",
+        "end": "2026-12-01T17:14:43",
+        "seconds": 162.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T17:14:44",
+        "end": "2026-12-01T17:21:52",
+        "seconds": 429.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T17:21:53",
+        "end": "2026-12-01T17:24:30",
+        "seconds": 158.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "SUSTAINED_LOAD",
+        "start": "2026-12-01T17:24:31",
+        "end": "2026-12-01T17:35:04",
+        "seconds": 634.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T17:35:05",
+        "end": "2026-12-01T17:35:05",
+        "seconds": 1.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T17:35:06",
+        "end": "2026-12-01T17:37:47",
+        "seconds": 162.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T17:37:48",
+        "end": "2026-12-01T17:45:28",
+        "seconds": 461.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T17:45:29",
+        "end": "2026-12-01T17:47:32",
+        "seconds": 124.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "SUSTAINED_LOAD",
+        "start": "2026-12-01T17:47:33",
+        "end": "2026-12-01T17:57:22",
+        "seconds": 590.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T17:57:23",
+        "end": "2026-12-01T17:57:23",
+        "seconds": 1.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T17:57:24",
+        "end": "2026-12-01T18:00:16",
+        "seconds": 173.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T18:00:17",
+        "end": "2026-12-01T18:08:08",
+        "seconds": 472.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "LOAD_RISING",
+        "start": "2026-12-01T18:08:09",
+        "end": "2026-12-01T18:08:38",
+        "seconds": 30.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_RESPONSE",
+        "start": "2026-12-01T18:08:39",
+        "end": "2026-12-01T18:10:27",
+        "seconds": 109.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "THERMAL_STEADY",
+        "start": "2026-12-01T18:10:28",
+        "end": "2026-12-01T18:19:38",
+        "seconds": 551.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "COOLING",
+        "start": "2026-12-01T18:19:39",
+        "end": "2026-12-01T18:22:49",
+        "seconds": 191.0,
+        "bridged_missing_seconds": 0,
+        "completed": true,
+        "left_censored": false,
+        "right_censored": false
+      },
+      {
+        "state": "IDLE",
+        "start": "2026-12-01T18:22:50",
+        "end": "2026-12-01T18:26:06",
+        "seconds": 197.0,
+        "bridged_missing_seconds": 0,
+        "completed": false,
+        "left_censored": false,
+        "right_censored": true
+      }
+    ],
+    "bridged_missing_seconds": 0,
+    "dwell": {
+      "IDLE": {
+        "runs": 34,
+        "completed_runs": 32,
+        "censored_runs": 2,
+        "observed_mean_seconds": 407.96875,
+        "observed_median_seconds": 470.5,
+        "observed_p25_seconds": 425.75,
+        "observed_p75_seconds": 513.0,
+        "observed_max_seconds": 604.0,
+        "hmm_expected_seconds": 408.92330325149675
+      },
+      "LOAD_RISING": {
+        "runs": 56,
+        "completed_runs": 56,
+        "censored_runs": 0,
+        "observed_mean_seconds": 60.589285714285715,
+        "observed_median_seconds": 45.0,
+        "observed_p25_seconds": 32.0,
+        "observed_p75_seconds": 70.0,
+        "observed_max_seconds": 187.0,
+        "hmm_expected_seconds": 60.35025470167066
+      },
+      "SUSTAINED_LOAD": {
+        "runs": 9,
+        "completed_runs": 9,
+        "censored_runs": 0,
+        "observed_mean_seconds": 427.0,
+        "observed_median_seconds": 590.0,
+        "observed_p25_seconds": 64.0,
+        "observed_p75_seconds": 634.0,
+        "observed_max_seconds": 687.0,
+        "hmm_expected_seconds": 426.92039956873055
+      },
+      "THERMAL_RESPONSE": {
+        "runs": 42,
+        "completed_runs": 42,
+        "censored_runs": 0,
+        "observed_mean_seconds": 60.88095238095238,
+        "observed_median_seconds": 90.0,
+        "observed_p25_seconds": 10.25,
+        "observed_p75_seconds": 99.75,
+        "observed_max_seconds": 110.0,
+        "hmm_expected_seconds": 61.06245007126676
+      },
+      "THERMAL_STEADY": {
+        "runs": 22,
+        "completed_runs": 22,
+        "censored_runs": 0,
+        "observed_mean_seconds": 360.77272727272725,
+        "observed_median_seconds": 396.5,
+        "observed_p25_seconds": 51.5,
+        "observed_p75_seconds": 639.0,
+        "observed_max_seconds": 751.0,
+        "hmm_expected_seconds": 361.71440658537813
+      },
+      "COOLING": {
+        "runs": 56,
+        "completed_runs": 56,
+        "censored_runs": 0,
+        "observed_mean_seconds": 112.48214285714286,
+        "observed_median_seconds": 119.0,
+        "observed_p25_seconds": 83.5,
+        "observed_p75_seconds": 150.75,
+        "observed_max_seconds": 191.0,
+        "hmm_expected_seconds": 112.35349025985383
+      }
+    }
+  }
+}

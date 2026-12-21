@@ -1,0 +1,65 @@
+{
+  "log_likelihood": [
+    -117209.93635369555,
+    -87903.29035692787,
+    -80877.43361439512,
+    -78949.89117691702,
+    -77949.0001131533,
+    -77262.99341331614,
+    -76891.64099436959,
+    -76712.07543599154,
+    -76595.84099164674,
+    -76515.86261744432,
+    -76473.9625019565,
+    -76460.64518373169,
+    -76452.89431498128,
+    -76444.90658020493,
+    -76441.4141668999,
+    -76440.26788971137
+  ],
+  "state_occupancy": {
+    "IDLE": 0.36036988445399787,
+    "LOAD_RISING": 0.0902911609874927,
+    "SUSTAINED_LOAD": 0.10227748727267591,
+    "THERMAL_RESPONSE": 0.06816008291185824,
+    "THERMAL_STEADY": 0.21121584138436195,
+    "COOLING": 0.16768554298961338
+  },
+  "covariance_shrinkage": 1.0,
+  "recordings": [
+    {
+      "csv": "data/synthetic/synthetic_omen_telemetry.csv",
+      "source_rows": 37567,
+      "resampled_seconds": 37567,
+      "missing_seconds": 0,
+      "duplicate_timestamps": 0,
+      "duration_seconds": 37566.0,
+      "start": "2026-12-01T08:00:00",
+      "end": "2026-12-01T18:26:06",
+      "workload_rows": {
+        "Idle": 19874,
+        "Cinebench": 6038,
+        "FurMark": 5808,
+        "Mixed": 5847
+      },
+      "mode_rows": {
+        "Silent": 12062,
+        "Balanced": 12770,
+        "Turbo": 12735
+      },
+      "feature_missing_percent": {
+        "cpu_usage": 0.0,
+        "gpu_usage": 0.0,
+        "cpu_temp": 0.0,
+        "gpu_temp": 0.0,
+        "fan_rpm": 0.0,
+        "cpu_load_slope": 0.02,
+        "cpu_temp_slope": 0.02,
+        "gpu_temp_slope": 0.02,
+        "fan_rpm_slope": 0.02
+      },
+      "cpu_temp_c_unchanged_adjacent_pct": 3.52,
+      "gpu_temp_c_unchanged_adjacent_pct": 4.53
+    }
+  ]
+}

@@ -16,22 +16,35 @@ def logsumexp(a: np.ndarray, axis: int | None = None) -> np.ndarray:
 
 
 def gaussian_logpdf(
-    x: np.ndarray, means: np.ndarray, variances: np.ndarray
+    x: np.ndarray,
+    means: np.ndarray,
+    covariances: np.ndarray,
 ) -> np.ndarray:
-    """Per-state diagonal Gaussian log likelihood, marginalizing missing (NaN) features."""
     arr = np.asarray(x, dtype=float)
     one = arr.ndim == 1
     if one:
         arr = arr[None, :]
-    if arr.ndim != 2 or arr.shape[1] != means.shape[1]:
-        raise ValueError(
-            f"Expected observations with {means.shape[1]} features; got {arr.shape}"
-        )
+
     known = np.isfinite(arr)
-    safe_diff = np.where(known[:, None, :], arr[:, None, :] - means[None, :, :], 0.0)
-    log_terms = np.log(2.0 * np.pi * variances)[None, :, :]
-    cost = np.where(
-        known[:, None, :], log_terms + safe_diff**2 / variances[None, :, :], 0.0
-    )
-    out = -0.5 * np.sum(cost, axis=2)
+    out = np.zeros((len(arr), len(means)))
+
+    for observed in np.unique(known, axis=0):
+        d = int(observed.sum())
+        if d == 0:
+            continue
+
+        rows = np.all(known == observed, axis=1)
+        values = arr[rows][:, observed]
+
+        for k, (mu, covariance) in enumerate(zip(means, covariances)):
+            diff = values - mu[observed]
+            cov = covariance[np.ix_(observed, observed)]
+            L = np.linalg.cholesky(cov)
+
+            y = np.linalg.solve(L, diff.T)
+            log_det = 2 * np.log(np.diag(L)).sum()
+            out[rows, k] = -0.5 * (
+                d * np.log(2 * np.pi) + log_det + np.sum(y**2, axis=0)
+            )
+
     return out[0] if one else out

@@ -9,6 +9,7 @@ from cycler import cycler
 import numpy as np
 
 from state_model.filtering import ModelArtifact
+from state_model.filtering.numerics import gaussian_logpdf
 from state_model.training.data import TelemetryData
 
 PALETTE = {
@@ -177,26 +178,53 @@ def data_plots(data: TelemetryData, out: Path) -> list[Path]:
     return [first, second]
 
 
-def _gaussian_surfaces(model: ModelArtifact, size: int = 55):
-    ix, iy = (
+def _gaussian_surfaces(
+    model: ModelArtifact,
+    size: int = 55,
+):
+    indices = [
         model.feature_names.index("cpu_usage"),
         model.feature_names.index("cpu_temp"),
-    )
-    means = model.means * model.scaler_std + model.scaler_mean
-    stds = np.sqrt(model.variances) * model.scaler_std
+    ]
+
+    scale = model.scaler_std[indices]
+    offset = model.scaler_mean[indices]
+
     surfaces = []
-    for mu, sd in zip(means, stds):
+
+    for mu, covariance in zip(model.means, model.covariances):
+        mean = mu[indices] * scale + offset
+
+        cov = covariance[np.ix_(indices, indices)] * np.outer(scale, scale)
+
+        sd = np.sqrt(np.diag(cov))
+
         xx = np.linspace(
-            max(0, mu[ix] - 3 * sd[ix]), min(105, mu[ix] + 3 * sd[ix]), size
+            max(0, mean[0] - 3 * sd[0]),
+            min(105, mean[0] + 3 * sd[0]),
+            size,
         )
+
         yy = np.linspace(
-            max(25, mu[iy] - 3 * sd[iy]), min(110, mu[iy] + 3 * sd[iy]), size
+            max(25, mean[1] - 3 * sd[1]),
+            min(110, mean[1] + 3 * sd[1]),
+            size,
         )
+
         x, y = np.meshgrid(xx, yy)
-        z = np.exp(
-            -0.5 * ((x - mu[ix]) / sd[ix]) ** 2 - 0.5 * ((y - mu[iy]) / sd[iy]) ** 2
-        ) / (2 * np.pi * sd[ix] * sd[iy])
+
+        points = np.column_stack((x.ravel(), y.ravel()))
+
+        log_density = gaussian_logpdf(
+            points,
+            mean[None, :],
+            cov[None, :, :],
+        )[:, 0]
+
+        z = np.exp(log_density).reshape(x.shape)
+
         surfaces.append((x, y, z))
+
     return surfaces
 
 
@@ -524,7 +552,7 @@ def sage_plots(model: ModelArtifact, report: dict, out: Path) -> list[Path]:
     ax.grid()
     written.append(save(fig, out, "17_convergence_to_stationarity.png"))
 
-    explanations = report["emissions"]["adjacent_pair_feature_contributions"]
+    explanations = report["emissions"]["adjacent_pair_feature_ablation"]
     pair_names = [
         " / ".join(item["states"]).replace("THERMAL_", "T_") for item in explanations
     ]
@@ -532,7 +560,7 @@ def sage_plots(model: ModelArtifact, report: dict, out: Path) -> list[Path]:
     proportions = np.array(
         [
             [
-                item["contributions"][f] / item["distance"] if item["distance"] else 0
+                item["distance_loss"][f] / item["distance"] if item["distance"] else 0
                 for f in feature_names
             ]
             for item in explanations
@@ -549,7 +577,7 @@ def sage_plots(model: ModelArtifact, report: dict, out: Path) -> list[Path]:
         xticklabels=[f.replace("_", "\n") for f in feature_names],
     )
     ax.tick_params(axis="x", labelsize=8)
-    ax.set_title("Features driving emission separation | permitted state neighbors")
+    ax.set_title("Emission separation | leave-one-feature-out ablation")
     for i in range(len(pair_names)):
         for j in range(len(feature_names)):
             v = proportions[i, j]
@@ -563,8 +591,13 @@ def sage_plots(model: ModelArtifact, report: dict, out: Path) -> list[Path]:
                     fontsize=8,
                     color="white" if v >= 0.58 else INK,
                 )
-    fig.colorbar(image, ax=ax, shrink=0.7, label="Share of Bhattacharyya distance")
-    written.append(save(fig, out, "18_emission_separation_drivers.png"))
+    fig.colorbar(
+        image,
+        ax=ax,
+        shrink=0.7,
+        label="Fraction of separation lost",
+    )
+    written.append(save(fig, out, "18_emission_feature_ablation.png"))
 
     hits = np.asarray(chain["expected_hitting_seconds"]) / 60
     fig, ax = plt.subplots(figsize=(9, 7.3), layout="constrained")
@@ -787,5 +820,99 @@ def sage_plots(model: ModelArtifact, report: dict, out: Path) -> list[Path]:
             label="Estimated stationary change (percentage points)",
         )
         written.append(save(fig, out, "25_stationary_sensitivity.png"))
+
+    correlations = report["emissions"]["correlation_matrices"]
+    features = list(model.feature_names)
+
+    diverging = LinearSegmentedColormap.from_list(
+        "correlation",
+        [
+            PALETTE["mint"],
+            PALETTE["paper"],
+            PALETTE["lavender"],
+        ],
+    )
+    fig, axes = plt.subplots(
+        2,
+        3,
+        figsize=(17, 10),
+        layout="constrained",
+    )
+
+    for ax, name in zip(axes.flat, names):
+        corr = np.asarray(correlations[name])
+        image = ax.imshow(
+            corr,
+            cmap=diverging,
+            vmin=-1,
+            vmax=1,
+        )
+        ax.set(
+            title=name.replace("_", " "),
+            xticks=range(len(features)),
+            yticks=range(len(features)),
+            xticklabels=[f.replace("_", "\n") for f in features],
+            yticklabels=[f.replace("_", " ") for f in features],
+        )
+        ax.tick_params(axis="x", labelsize=7)
+        ax.tick_params(axis="y", labelsize=7)
+        ax.grid(False)
+
+        for i in range(len(features)):
+            for j in range(len(features)):
+                value = corr[i, j]
+                if i != j and abs(value) >= 0.5:
+                    ax.text(
+                        j,
+                        i,
+                        f"{value:.2f}",
+                        ha="center",
+                        va="center",
+                        fontsize=7,
+                        color=INK,
+                    )
+
+    fig.suptitle(
+        "Learned state-specific correlations",
+        fontsize=18,
+        weight="bold",
+    )
+    fig.colorbar(
+        image,
+        ax=axes.ravel().tolist(),
+        shrink=0.8,
+        label="Correlation coefficient",
+    )
+
+    written.append(save(fig, out, "26_state_correlations.png"))
+
+    spectra = report["emissions"]["covariance_eigenvalues"]
+    conditions = report["emissions"]["covariance_condition_numbers"]
+    fig, ax = plt.subplots(
+        figsize=(11, 5.5),
+        layout="constrained",
+    )
+
+    for i, name in enumerate(names):
+        eigenvalues = spectra[name]
+        ax.plot(
+            range(1, len(eigenvalues) + 1),
+            eigenvalues,
+            marker="o",
+            color=COLORS[i],
+            label=(f"{name.replace('_', ' ')} (κ = {conditions[name]:.1f})"),
+        )
+
+    ax.set(
+        xlabel="Principal direction",
+        ylabel="Eigenvalue",
+        yscale="log",
+        xticks=range(1, len(model.feature_names) + 1),
+    )
+    ax.set_title("Covariance spectra | standardized feature space")
+    ax.legend(frameon=False, fontsize=9)
+    ax.grid()
+
+    written.append(save(fig, out, "27_covariance_spectra.png"))
 
     return written

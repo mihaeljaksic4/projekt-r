@@ -13,7 +13,7 @@ class ModelArtifact:
     transitions: np.ndarray
     mask: np.ndarray
     means: np.ndarray  # standardized Gaussian means (K, D)
-    variances: np.ndarray  # standardized diagonal variances (K, D)
+    covariances: np.ndarray  # standardized covariances (K, D, D)
     scaler_mean: np.ndarray  # original feature units (D,)
     scaler_std: np.ndarray  # original feature units (D,)
     cadence_seconds: float = 1.0
@@ -26,7 +26,7 @@ class ModelArtifact:
             "transitions": (self.transitions, (k, k)),
             "mask": (self.mask, (k, k)),
             "means": (self.means, (k, d)),
-            "variances": (self.variances, (k, d)),
+            "covariances": (self.covariances, (k, d, d)),
             "scaler_mean": (self.scaler_mean, (d,)),
             "scaler_std": (self.scaler_std, (d,)),
         }
@@ -41,7 +41,7 @@ class ModelArtifact:
             "pi",
             "transitions",
             "means",
-            "variances",
+            "covariances",
             "scaler_mean",
             "scaler_std",
         ):
@@ -55,8 +55,12 @@ class ModelArtifact:
             raise ValueError("Each transition row must sum to 1")
         if np.any(self.transitions[~self.mask] != 0):
             raise ValueError("Transition matrix violates the binary mask")
-        if np.any(self.variances <= 0) or np.any(self.scaler_std <= 0):
-            raise ValueError("Variances and scaling factors must be positive")
+        if not np.allclose(self.covariances, self.covariances.swapaxes(1, 2)):
+            raise ValueError("Covariances must be symmetric")
+        np.linalg.cholesky(self.covariances)
+
+        if np.any(self.scaler_std <= 0):
+            raise ValueError("Scaling factors must be positive")
         if self.cadence_seconds <= 0:
             raise ValueError("Cadence must be positive")
 
@@ -65,7 +69,7 @@ class ModelArtifact:
         output = Path(path)
         output.parent.mkdir(parents=True, exist_ok=True)
         manifest = {
-            "schema_version": 1,
+            "schema_version": 2,
             "states": list(self.states),
             "feature_names": list(self.feature_names),
             "cadence_seconds": self.cadence_seconds,
@@ -77,7 +81,7 @@ class ModelArtifact:
             transitions=self.transitions,
             mask=self.mask.astype(np.uint8),
             means=self.means,
-            variances=self.variances,
+            covariances=self.covariances,
             scaler_mean=self.scaler_mean,
             scaler_std=self.scaler_std,
             manifest=np.array(json.dumps(manifest)),
@@ -87,7 +91,7 @@ class ModelArtifact:
     def load(cls, path: str | Path) -> ModelArtifact:
         with np.load(path, allow_pickle=False) as archive:
             manifest = json.loads(str(archive["manifest"].item()))
-            if manifest.get("schema_version") != 1:
+            if manifest.get("schema_version") != 2:
                 raise ValueError("Unsupported model artifact format")
             params = cls(
                 states=tuple(manifest["states"]),
@@ -96,7 +100,7 @@ class ModelArtifact:
                 transitions=np.asarray(archive["transitions"], dtype=float),
                 mask=np.asarray(archive["mask"], dtype=bool),
                 means=np.asarray(archive["means"], dtype=float),
-                variances=np.asarray(archive["variances"], dtype=float),
+                covariances=np.asarray(archive["covariances"], dtype=float),
                 scaler_mean=np.asarray(archive["scaler_mean"], dtype=float),
                 scaler_std=np.asarray(archive["scaler_std"], dtype=float),
                 cadence_seconds=float(manifest["cadence_seconds"]),

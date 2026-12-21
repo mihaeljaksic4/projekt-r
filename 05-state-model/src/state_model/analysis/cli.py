@@ -171,7 +171,13 @@ def main() -> None:
 
     index = []
     for path in args.csv:
-        data = load_omen_csv(path)
+        window = (
+            artifact.metadata["slope_window_seconds"] if args.command == "model" else 30
+        )
+        data = load_omen_csv(
+            path,
+            slope_window_seconds=window,
+        )
         out = args.out / path.stem if multiple else args.out
         out.mkdir(parents=True, exist_ok=True)
         if args.command == "data":

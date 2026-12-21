@@ -1,0 +1,35 @@
+{
+  "observations_filtered": 37538,
+  "valid_observation_samples": 37538,
+  "prediction_only_samples": 0,
+  "reported_state": "guarded",
+  "state_counts": {
+    "IDLE": 11725,
+    "LOAD_RISING": 4182,
+    "SUSTAINED_LOAD": 3823,
+    "THERMAL_RESPONSE": 2191,
+    "THERMAL_STEADY": 7623,
+    "COOLING": 7994
+  },
+  "guarded_observed_switches": 193,
+  "guarded_forbidden_direct_switches": 0,
+  "posterior_entropy_mean_nats": 0.006433403971392062,
+  "sage_report": "sage_diagnostics.json",
+  "interpretation_report": "state_interpretation.json",
+  "dynamics_report": "state_dynamics.json",
+  "comparison": {
+    "map_state_counts": {
+      "IDLE": 13422,
+      "LOAD_RISING": 3507,
+      "SUSTAINED_LOAD": 3806,
+      "THERMAL_RESPONSE": 2555,
+      "THERMAL_STEADY": 7895,
+      "COOLING": 6353
+    },
+    "map_vs_viterbi_agreement": 0.9892908519367042,
+    "guarded_vs_map_agreement": 0.9235974212797698,
+    "map_observed_switches": 228,
+    "viterbi_observed_switches": 218,
+    "map_forbidden_direct_switches": 6
+  }
+}

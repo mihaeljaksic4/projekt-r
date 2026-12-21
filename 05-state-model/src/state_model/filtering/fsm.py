@@ -16,6 +16,7 @@ GUARDS = {
     ("IDLE", "LOAD_RISING"): lambda f: f["load_onset"],
     ("LOAD_RISING", "IDLE"): lambda f: f["low_load"] and not f["cooling"],
     ("LOAD_RISING", "SUSTAINED_LOAD"): lambda f: f["sustained_load"],
+    ("LOAD_RISING", "THERMAL_RESPONSE"): lambda f: f["warm"] and f["heating"],
     ("LOAD_RISING", "COOLING"): lambda f: f["low_load"] and f["cooling"],
     ("SUSTAINED_LOAD", "THERMAL_RESPONSE"): lambda f: f["warm"] and f["heating"],
     ("SUSTAINED_LOAD", "COOLING"): lambda f: f["low_load"] and f["cooling"],
