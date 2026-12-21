@@ -136,7 +136,7 @@ wheels = [
 
 [[package]]
 name = "state-model"
-version = "0.3.1"
+version = "0.5.0"
 source = { editable = "../05-state-model" }
 dependencies = [
     { name = "numpy" },

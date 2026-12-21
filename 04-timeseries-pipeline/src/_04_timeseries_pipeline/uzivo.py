@@ -15,7 +15,7 @@ from .izvor_dio3 import IzvorDio3
 KASNJENJE = 0.5
 BUFFER_SEK = PROZOR + HORIZONT + 5
 SALJI_DIJELU6 = True
-IZVOR = "dio3"
+IZVOR = "lazni" #ili dio3
 
 def vrijeme_eventa(event):
     return event["timestamp"]

@@ -53,15 +53,15 @@ def sto_event_mijenja(event):
 def uzorci_u_tablicu(uzorci):
     redci = []
     for uzorak in uzorci:
-        for kanal, vrijednost in uzorak.get("metrics", {}.items()):
+        for kanal, vrijednost in uzorak.get("metrics", {}).items():
             kanal = IMENA.get(kanal, kanal)
             if ispravno_vrijednost(kanal, vrijednost):
                 redci.append({"timestamp": uzorak["timestamp"], "kanal": kanal,"vrijednost":float(vrijednost)})
 
-    tabl = pandas.DataFrame(redci, colums=["timestamp","kanal" ,"vrijednost"])
+    tabl = pandas.DataFrame(redci, columns=["timestamp","kanal" ,"vrijednost"])
 
     #broj v pravo vrijeme
-    tabl["timestamp"] = pandas.to_datetime(tablica["timestamp"], unit="s").dt.floor("1s")
+    tabl["timestamp"] = pandas.to_datetime(tabl["timestamp"], unit="s").dt.floor("1s")
     tablica = tabl.pivot_table(index="timestamp", columns="kanal", values="vrijednost", aggfunc="mean")
 
     #sve sekunde od prve do zadnje. svi kanali
@@ -98,7 +98,7 @@ def dodaj_postavke(tablica, eventi):
 
     #po svim sek
     for naziv, pocetna_vrijednost in POCETNE_POSTAVKE.items():
-        prom_postavke = promjene[promjene["naziv"] == naziv].set_index("timestamp")[vrijednost]
+        prom_postavke = promjene[promjene["naziv"] == naziv].set_index("timestamp")["vrijednost"]
         
         prom_postavke = prom_postavke[~prom_postavke.index.duplicated(keep="last")]
         #ako ih je vise v istoj sekundi zadnja se deva
