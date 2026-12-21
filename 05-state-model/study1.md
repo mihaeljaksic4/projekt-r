@@ -1,4 +1,4 @@
-# Study 1 --- Sensitivity to temporal window length and covariance regularization
+# Study 1 -- Sensitivity to temporal window length and covariance regularization
 
 ## Abstract
 
