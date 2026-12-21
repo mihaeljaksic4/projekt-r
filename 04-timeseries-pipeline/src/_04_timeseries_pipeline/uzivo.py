@@ -15,7 +15,8 @@ from .izvor_dio3 import IzvorDio3
 KASNJENJE = 0.5
 BUFFER_SEK = PROZOR + HORIZONT + 5
 SALJI_DIJELU6 = True
-IZVOR = "lazni" #ili dio3
+IZVOR = "dio3" #ili dio3 ili lazni
+TRAJE_SEK = 240 #0 ide ako ctrl+c
 
 def vrijeme_eventa(event):
     return event["timestamp"]
@@ -265,8 +266,12 @@ def main():
     try:
         from . import pregled
         pregled.ocisti()
+        kraj = time.time() + TRAJE_SEK
 
         while True:
+            if TRAJE_SEK > 0 and time.time() >= kraj:
+                print("\nKraj")
+                break
             sada = time.time()
 
             uzorci, eventi = izvor.dohvati(sada - KASNJENJE)

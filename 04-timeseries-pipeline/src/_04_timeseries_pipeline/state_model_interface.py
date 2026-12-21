@@ -1,6 +1,6 @@
 from state_model.filtering import StateModel
 
-model = StateModel.load("models/omen_v1.npz")
+model = StateModel.load("models/w030_s0.5.npz") #omen_v1.npz
 
 
 def on_pipeline_packet(packet: dict) -> dict:
