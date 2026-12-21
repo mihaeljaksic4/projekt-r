@@ -34,3 +34,6 @@ class LazniIzvorUzivo:
         while self.eventi and self.eventi[0]["timestamp"] < do_vremena:
             eventi.append(self.eventi.popleft())
         return uzorci, eventi
+
+    def zatvori(self):
+        pass

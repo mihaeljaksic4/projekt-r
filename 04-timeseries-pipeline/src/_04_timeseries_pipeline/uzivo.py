@@ -10,11 +10,12 @@ from .pipeline import PROZOR, HORIZONT, rolling_znacajke, poruka_za_dio5, featur
 from .lazni_dijelovi import lazni_prediction_control
 from .pregled import spremi_pregled
 from .izvor import LazniIzvorUzivo
+from .izvor_dio3 import IzvorDio3
 
 KASNJENJE = 0.5
 BUFFER_SEK = PROZOR + HORIZONT + 5
 SALJI_DIJELU6 = True
-
+IZVOR = "dio3"
 
 def vrijeme_eventa(event):
     return event["timestamp"]
@@ -252,7 +253,10 @@ class UTijekuObrada:
 
 
 def main():
-    izvor = LazniIzvorUzivo()
+    if IZVOR == "dio3":
+        izvor = IzvorDio3()
+    else:
+        izvor = LazniIzvorUzivo()
     session_id = "uzivo_" + datetime.now().strftime("%Y%m%d_%H%M%S")
 
     obrada = UTijekuObrada(session_id)
@@ -261,11 +265,11 @@ def main():
     try:
         from . import pregled
         pregled.ocisti()
-        
+
         while True:
             sada = time.time()
 
-            uzorci, eventi = izvor.dohvati(sada)
+            uzorci, eventi = izvor.dohvati(sada - KASNJENJE)
             for uzorak in uzorci:
                 obrada.novi_uzorak(uzorak)
             for event in eventi:
@@ -284,6 +288,7 @@ def main():
     except KeyboardInterrupt:
         print("\nZaustavljeno rucno.")
     finally:
+        izvor.zatvori()
         print(obrada.sazetak())
 
 
