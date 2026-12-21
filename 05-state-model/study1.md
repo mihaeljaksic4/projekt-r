@@ -66,7 +66,7 @@ $$
 For each state, the estimated covariance $\widehat\Sigma_k$ is regularized during the Baum–Welch M-step according to
 
 $$
-\Sigma_{k,\lambda}=(1-\lambda)\widehat\Sigma_k+\lambda\operatorname{diag}(\widehat\Sigma_k).
+\Sigma_{k,\lambda}=(1-\lambda)\widehat\Sigma_k+\lambda\mathrm{diag}(\widehat\Sigma_k).
 $$
 
 At $\lambda=1$, the emissions are diagonal, imposing conditional independence of the nine features given the hidden state which restricts physical interpretations. At $\lambda=0$, no diagonal shrinkage is applied. Intermediate values weaken the estimated off diagonal entries corresponding to our choice of how much imporatnce we place on them. 
