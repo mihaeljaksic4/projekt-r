@@ -887,41 +887,37 @@ def statistical_plots(results, comparisons, out):
     fig.suptitle(f"Shrinkage trade-off | {ref_window} s feature window")
     save(fig, out, "shrinkage_tradeoff.png")
 
-    fig, ax = plt.subplots(figsize=(11, 6), layout="constrained")
-    for i, s in enumerate(shrinkages):
-        c = sorted(
-            (
-                r
-                for r in comparisons
-                if r["kind"] == "shrinkage"
-                and r["metric"] == "observation_ll"
-                and r["shrinkage"] == s
-            ),
-            key=lambda r: r["window"],
-        )
-        if not c:
-            continue
-        color = COLORS[i % len(COLORS)]
-        ax.plot(
-            [r["window"] for r in c],
-            [r["mean"] for r in c],
-            "o-",
-            color=color,
-            label=f"{s:g}",
-        )
-        for r in c:
-            if r["ci95"]:
-                ax.vlines(r["window"], *r["ci95"], color=color, lw=1)
-    ax.axhline(0, color=PALETTE["muted"], ls="--")
-    ax.set(
-        title="Paired likelihood gain over strongest selected shrinkage",
-        xlabel="Feature window (s)",
-        ylabel="Candidate - reference (nats / observed row)",
-        xticks=windows,
+    # Separate windows so the paired intervals never overlap adjacent series.
+    ncols = min(4, len(windows))
+    nrows = (len(windows) + ncols - 1) // ncols
+    fig, axes = plt.subplots(
+        nrows, ncols, figsize=(3.6 * ncols, 3.2 * nrows + 0.6),
+        sharex=True, sharey=True, squeeze=False, layout="constrained",
     )
-    if ax.get_legend_handles_labels()[0]:
-        ax.legend(title="Shrinkage")
-    ax.grid(True)
+    for ax, w in zip(axes.flat, windows):
+        effects = sorted(
+            (c for c in comparisons if c["kind"] == "shrinkage"
+             and c["metric"] == "observation_ll" and c["window"] == w),
+            key=lambda c: c["shrinkage"],
+        )
+        ax.axvline(0, color=PALETTE["muted"], ls="--", lw=1)
+        for i, effect in enumerate(effects):
+            if effect["ci95"]:
+                ax.hlines(i, *effect["ci95"], color=COLORS[0], lw=2)
+            ax.scatter(effect["mean"], i, color=COLORS[0], zorder=3)
+            ax.text(0.98, i, f'{effect["wins"]}/{len(effect["per_recording_difference"])}',
+                    transform=ax.get_yaxis_transform(), ha="right", va="center",
+                    fontsize=9, color=PALETTE["muted"])
+        ax.set(title=f"{w} s", yticks=range(len(effects)),
+               yticklabels=[f'{e["shrinkage"]:g}' for e in effects])
+        ax.margins(x=0.24, y=0.18)
+        ax.tick_params(labelbottom=True)
+    for ax in list(axes.flat)[len(windows):]:
+        ax.remove()
+    fig.suptitle(f"Paired likelihood gain over λ = {max(shrinkages):g}   ·   "
+                 "Mean and 95% bootstrap interval   ·   Wins / blocks")
+    fig.supxlabel("Held-out gain (nats per observed row)")
+    fig.supylabel("Shrinkage λ")
     save(fig, out, "paired_likelihood_gain.png")
 
     if len(windows) > 1:
@@ -982,61 +978,63 @@ def statistical_plots(results, comparisons, out):
         )
         save(fig, out, "paired_window_effects.png")
 
-    fig, axes = plt.subplots(2, 2, figsize=(13, 9), layout="constrained")
+    def matrix(value):
+        return np.array([
+            [value(by[w, s]) if (w, s) in by else np.nan for w in windows]
+            for s in shrinkages
+        ], dtype=float)
 
-    def cell(w, s, key):
-        r = by.get((w, s))
-        if not r:
-            return np.nan
-        if key == "condition":
-            return np.log10(r["covariance"]["max_condition_number"])
-        stat = r["statistics"].get(key)
-        return stat["mean"] if stat else np.nan
-
-    for ax, key, title in zip(
-        axes.flat,
-        (
-            "forecast_log_skill",
-            "guard_disagreement",
-            "fixed_guard_disagreement",
-            "condition",
-        ),
-        (
-            "Mean forecast log skill (nats)",
-            "Matched guard disagreement (%)",
-            "Fixed guard disagreement (%)",
-            "log10(max condition number)",
-        ),
-    ):
-        values = np.array([[cell(w, s, key) for w in windows] for s in shrinkages])
-        if "disagreement" in key:
-            values *= 100
-        image = ax.imshow(values, aspect="auto", cmap="Purples")
-        ax.set(
-            title=title,
-            xticks=range(len(windows)),
-            xticklabels=windows,
-            yticks=range(len(shrinkages)),
-            yticklabels=[f"{s:g}" for s in shrinkages],
-            xlabel="Window (s)",
-            ylabel="Shrinkage",
-        )
+    def heatmap(ax, values, title, digits=2, signed=False):
+        finite = values[np.isfinite(values)]
+        ax.set(title=title, xticks=range(len(windows)), xticklabels=windows,
+               yticks=range(len(shrinkages)), yticklabels=[f"{s:g}" for s in shrinkages],
+               xlabel="Feature window (s)", ylabel="Shrinkage λ")
         ax.grid(False)
+        if not finite.size:
+            ax.text(0.5, 0.5, "No observations", transform=ax.transAxes, ha="center")
+            return
+        limit = max(abs(finite).max(), 1e-10)
+        image = ax.imshow(values, aspect="auto", cmap="PuOr" if signed else "Purples",
+                          vmin=-limit if signed else None, vmax=limit if signed else None)
         for i, j in np.ndindex(values.shape):
             v = values[i, j]
             if np.isfinite(v):
-                textcolor = "white" if image.norm(v) > 0.65 else PALETTE["ink"]
-                ax.text(
-                    j,
-                    i,
-                    f"{v:.2f}",
-                    ha="center",
-                    va="center",
-                    fontsize=9,
-                    color=textcolor,
-                )
-        fig.colorbar(image, ax=ax, shrink=0.8)
-    save(fig, out, "window_shrinkage_grid.png")
+                red, green, blue, _ = image.cmap(image.norm(v))
+                dark = 0.299 * red + 0.587 * green + 0.114 * blue < 0.52
+                ax.text(j, i, f"{v:.{digits}f}", ha="center", va="center",
+                        fontsize=9, color="white" if dark else PALETTE["ink"])
+
+    def means(key):
+        return matrix(lambda r: r["statistics"].get(key, {}).get("mean", np.nan))
+
+    # Center each column separately because feature distributions change with W.
+    fig, axes = plt.subplots(1, 2, figsize=(13, 4.7), layout="constrained")
+    train = matrix(lambda r: r["training_score"]["equal_recording_mean"])
+    held = means("observation_ll")
+    for ax, values, label in zip(axes, (train, held), ("Training", "Held-out")):
+        gap = np.nanmax(values, axis=0) - values
+        heatmap(ax, gap, label, digits=3)
+        for j, i in enumerate(np.nanargmin(gap, axis=0)):
+            ax.add_patch(plt.Rectangle((j - 0.48, i - 0.48), 0.96, 0.96,
+                                       fill=False, edgecolor=COLORS[0], lw=2))
+    fig.suptitle("Likelihood shortfall from the best fit in each column (nats per row)")
+    save(fig, out, "likelihood_optima.png")
+
+    fig, axes = plt.subplots(1, 2, figsize=(13, 4.7), layout="constrained")
+    heatmap(axes[0], means("forecast_log_skill"), "Log skill (nats per prediction)", 3, True)
+    heatmap(axes[1], means("forecast_mae_gain"), "Reduction in MAE (°C)", 3, True)
+    fig.suptitle("Temperature forecasts relative to persistence   ·   Positive favors HMM")
+    save(fig, out, "forecast_skill.png")
+
+    fig, axes = plt.subplots(1, 2, figsize=(13, 4.7), layout="constrained")
+    fixed = means("fixed_guard_disagreement")
+    heatmap(axes[0], 100 * (means("guard_disagreement") - fixed),
+            "Reduction in disagreement (percentage points)", 2, True)
+    heatmap(axes[1], 100 * fixed, "Remaining disagreement (%)")
+    fig.suptitle("Effect of fixing the guard window at 30 s")
+    save(fig, out, "guard_window_effect.png")
+
+
 
     fig, axes = plt.subplots(2, 2, figsize=(12, 8), layout="constrained")
     for ax, metric, title, ylabel in (
@@ -1135,6 +1133,26 @@ def statistical_plots(results, comparisons, out):
     ax.grid(False)
     fig.colorbar(image, ax=ax, label="Mean separation lost over adjacent pairs (%)")
     save(fig, out, "grouped_ablation.png")
+
+    fig, axes = plt.subplots(1, 2, figsize=(11, 4.4), layout="constrained", sharey=True)
+    for ax, states in zip(axes, (("IDLE", "COOLING"), ("THERMAL_RESPONSE", "THERMAL_STEADY"))):
+        full, reduced = [], []
+        for r in rows:
+            pair = next((p for p in r["ablation"]["pairs"]
+                         if set(p["states"]) == set(states)), None)
+            distance = pair["distance"] if pair else np.nan
+            loss = pair["groups"]["all_thermal"]["distance_loss"] if pair else np.nan
+            full.append(distance)
+            reduced.append(distance - loss)
+        ax.plot(xs, full, "o-", color=COLORS[0], label="All features")
+        ax.plot(xs, reduced, "s--", color=COLORS[1], label="Without temperature features")
+        ax.fill_between(xs, full, reduced, color=COLORS[0], alpha=0.12)
+        ax.set(title=" / ".join(states).replace("_", " "), xlabel="Shrinkage λ",
+               xticks=xs, ylim=(0, None))
+    axes[0].set_ylabel("Bhattacharyya distance")
+    axes[0].legend(loc="lower right", fontsize=9)
+    fig.suptitle(f"Separation lost after removing temperatures and their slopes ({ref_window} s)")
+    save(fig, out, "thermal_separation.png")
 
 
 def main():

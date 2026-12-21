@@ -190,7 +190,9 @@ At $W=30$ s, the covariance benefit is particularly clear:
 
 For $\lambda=0.1$, the gain of 1.504 nats per observed row corresponds to a factor of $e^{1.504}\approx4.50$ in the geometric mean sequence likelihood density per observation, relative to the diagonal configuration.
 
-![Paired held-out likelihood gains relative to diagonal covariance](outputs/study1/paired_likelihood_gain.png)
+![Paired likelihood gains by feature window](outputs/study1/paired_likelihood_gain.png)
+
+**Figure 1. Learning covariance improves mean held-out fit at every window.** Dots show mean gains over the diagonal model at the same window. Bars give 95% paired bootstrap intervals across six held-out blocks. Counts show how often the candidate wins. All 35 means are positive, although some intervals include zero.
 
 **Finding:** the assumption of conditional independence discards statistically useful relationships between telemetry features. The benefit of learning covariance persists on held-out blocks and is not restricted to the training data.
 
@@ -211,7 +213,13 @@ Removing the final 0.1 of shrinkage improves training likelihood by 0.233 nats p
 
 The interaction becomes more apparent as the feature window increases. The observed likelihood-optimal shrinkage is zero at 30 and 45 seconds, 0.1 at 60–90 seconds, and 0.25 at 105 and 120 seconds. At 120 seconds, $\lambda=0.25$ achieves a held-out likelihood of −2.366, compared to −2.955 for zero shrinkage, despite the latter achieving better training fit.
 
-![Training and validation likelihood, generalization gap, and covariance diagnostics](outputs/study1/shrinkage_tradeoff.png)
+![Training and held-out likelihood shortfalls by window](outputs/study1/likelihood_optima.png)
+
+**Figure 2. The preferred shrinkage changes with window length.** Each cell gives the loss in nats per observed row relative to the best shrinkage in that column and panel. Outlines mark the observed optima. Training favors zero shrinkage throughout. The held-out optimum moves from 0 to 0.1 and then 0.25. Small gaps alone cannot establish a unique winner.
+
+![Fit and covariance diagnostics at 30 seconds](outputs/study1/shrinkage_tradeoff.png)
+
+**Figure 3. Regularization changes both fit and conditioning.** At 30 s, increasing shrinkage suppresses within-state correlations. The lower panels show how the largest condition number and mean absolute correlation change alongside the likelihood curves above. The condition number uses a logarithmic scale.
 
 Additional direct paired comparisons between the nearly optimal configurations yield:
 
@@ -243,7 +251,9 @@ Mean forecast log skill, averaged over the two sensors, three horizons, six held
 
 For every shrinkage coefficient considered individually, the highest aggregate forecast log skill occurs at 30 seconds. The best observed configuration is $W=30$, $\lambda=0.75$, with a score of +0.1068 nats. Its recording-level bootstrap interval is [−0.102, +0.323], however, so even this configuration does not establish a clear improvement over persistence.
 
-![Forecast skill across window lengths and shrinkages](outputs/study1/window_shrinkage_grid.png)
+![Forecast log skill and mean absolute error gain relative to persistence](outputs/study1/forecast_skill.png)
+
+**Figure 4. The two forecast criteria give different answers.** Purple favors the HMM and orange favors persistence. Each cell averages both sensors and all three horizons within each block, then weights blocks equally. The 30 s window maximizes log skill in every row, while every mean absolute error gain is negative. The panels use different units and color scales.
 
 The results are also dependent on the prediction horizon. For example, the 30 second, $\lambda=0.1$ model has negative log skill for 30 second GPU temperature forecasts (approximately −0.473 nats), but positive skill for 120 second GPU forecasts (+0.263). Short-horizon persistence is difficult to outperform because of thermal inertia. More generally, none of the 42 configurations achieves lower recording averaged MAE than persistence on any of the six sensor horizon tasks.
 
@@ -267,7 +277,9 @@ When the HMM and FSM receive derivatives calculated over the same feature window
 
 The table averages recording-level disagreement rates across shrinkage coefficients. The matched and fixed versions receive identical MAP trajectories, the improvement therefore arises from changing the guard inputs rather than retraining the HMM.
 
-![Window-dependent performance relative to the 30-second reference](outputs/study1/paired_window_effects.png)
+![Reduction and residual disagreement with fixed guards](outputs/study1/guard_window_effect.png)
+
+**Figure 5. Fixing the guard window reduces disagreement in all 36 longer-window configurations.** The left panel subtracts fixed from matched disagreement in percentage points. The right shows the percentage of time the fixed FSM still disagrees with MAP. At 120 s and λ = 0.5, disagreement falls by 2.12 points yet remains above 55%. Agreement alone cannot establish state accuracy.
 
 At $W=120$ s and $\lambda=0.75$, fixed window guards reduce disagreement from 9.90% to 2.76%, and the longest uninterrupted disagreement decreases from 118 to 39 seconds. Both versions detect all 24 evaluated workload events. Thus, longer HMM histories do not inherently produce poor guarded behavior: the guard time scale can be a substantial contributor.
 
@@ -318,7 +330,13 @@ At 30 seconds, reducing shrinkage decreases the relative contribution of thermal
 | | 0.1 | 2.463 | 1.372 | 44.3% |
 | | 0 | 2.411 | 1.375 | 43.0% |
 
-![Grouped emission ablation](outputs/study1/grouped_ablation.png)
+![Mean relative loss of separation by feature group](outputs/study1/grouped_ablation.png)
+
+**Figure 6. Feature groups contribute differently as shrinkage changes.** Shading shows the mean percentage of Bhattacharyya distance lost across adjacent state pairs at 30 s. Each group is removed separately. Groups overlap, so percentages need not sum to 100%.
+
+![Full and remaining distances for two state pairs](outputs/study1/thermal_separation.png)
+
+**Figure 7. A smaller percentage loss can conceal weaker separation.** Shading gives the absolute distance lost when CPU and GPU temperatures and their slopes are removed. Compare the dashed curves at λ = 0 and λ = 1. Under full covariance the remaining distance falls for IDLE versus COOLING and rises slightly for THERMAL_RESPONSE versus THERMAL_STEADY.
 
 For the first pair, full covariance produces a smaller relative loss, but also a smaller absolute remaining separation. For the second pair, the remaining separation is slightly larger. These results are consistent with covariance changing how information shared by multiple sensors contributes to the emission distributions. Since all models were fitted independently, changes in separation also reflect changes in estimated means and marginal variances, not solely the off diagonal covariance entries.
 
